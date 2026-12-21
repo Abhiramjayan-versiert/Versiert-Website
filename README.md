@@ -127,9 +127,11 @@ The form validates every field. It sends in one of three ways, depending on conf
 
 1. **Web3Forms** (free): set `NEXT_PUBLIC_WEB3FORMS_KEY`.
 2. **Formspree** or any compatible endpoint (free tier): set `NEXT_PUBLIC_FORM_ENDPOINT`.
-3. **Neither set (current default):** a mailto fallback opens the visitor's email app with the enquiry pre-filled. The site tells the visitor to press send; it never shows a fake "sent" message.
+3. **Neither set:** a mailto fallback opens the visitor's email app with the enquiry pre-filled. The site tells the visitor to press send; it never shows a fake "sent" message.
 
 A success message appears only after the backend confirms delivery. A failed request shows an error with an email fallback link. A hidden honeypot field filters basic bots.
+
+By default, enquiries go to Versiert Hub (`form.endpoint` in `content/site.json`) and appear there under Leads. The two variables above override that.
 
 See `.env.example`. Add the variable in your hosting dashboard, then redeploy.
 
