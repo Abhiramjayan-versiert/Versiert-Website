@@ -60,9 +60,14 @@ export function Footer() {
           <p>
             © {year} {site.name}. All rights reserved.
           </p>
-          <a href="#top" className="inline-flex items-center gap-2 hover:text-white">
-            Back to top <ArrowUp className="h-4 w-4" aria-hidden />
-          </a>
+          <div className="flex items-center gap-6">
+            <a href="https://app.versiert.in/login" rel="nofollow" className="hover:text-white">
+              Team login
+            </a>
+            <a href="#top" className="inline-flex items-center gap-2 hover:text-white">
+              Back to top <ArrowUp className="h-4 w-4" aria-hidden />
+            </a>
+          </div>
         </div>
       </div>
 
