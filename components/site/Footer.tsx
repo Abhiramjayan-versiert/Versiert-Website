@@ -75,9 +75,6 @@ export function Footer({ s }: { s: Settings }) {
           </p>
           <p className="meta md:text-center">{place}</p>
           <div className="meta flex flex-wrap items-center gap-6 md:justify-end">
-            <a href={s.employeeLoginUrl || "https://app.versiert.in/login"} rel="nofollow" className="hover:text-fg">
-              Employee login
-            </a>
             <button type="button" data-cookie-settings className="uppercase hover:text-fg">
               Cookies
             </button>
