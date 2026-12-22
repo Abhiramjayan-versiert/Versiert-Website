@@ -13,6 +13,10 @@
   --color-paper: #ffffff;
   /* Single restrained accent: a warm tungsten tone, used sparingly. */
   --color-tungsten: #e8c79a;
+  /* Off-white surfaces for light editorial sections. */
+  --color-bone: #f2f0eb;
+  --color-bone-2: #e6e3dc;
+  --color-stone: #5f5f5f;
 
   --font-sans: var(--font-geist-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
@@ -205,4 +209,60 @@
 /* Hide the custom cursor helper on touch devices */
 @media (hover: none), (pointer: coarse) {
   .cursor-dot { display: none !important; }
+}
+
+
+/* ---------- Corporate site additions ---------- */
+@layer components {
+  .section { padding-block: clamp(4.5rem, 10vw, 9rem); }
+  .section-tight { padding-block: clamp(3rem, 6vw, 5.5rem); }
+  .light { background: var(--color-bone); color: var(--color-ink); }
+  .light .eyebrow { color: var(--color-stone); }
+  .light .text-muted-ui { color: var(--color-stone); }
+  .btn-dark { background: var(--color-ink); color: var(--color-paper); }
+  .btn-dark::before { background: #333; }
+  .btn-outline-dark { border: 1px solid rgb(0 0 0 / 0.3); color: var(--color-ink); }
+  .btn-outline-dark::before { background: var(--color-ink); }
+  .btn-outline-dark:hover, .btn-outline-dark:focus-visible { color: var(--color-paper); border-color: var(--color-ink); }
+  .btn-sm { height: 2.5rem; padding-inline: 1.1rem; font-size: 0.8125rem; }
+
+  .chip {
+    display: inline-flex; align-items: center; gap: .4rem; height: 2.25rem; padding-inline: .95rem;
+    border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.2); font-size: .8125rem; white-space: nowrap;
+    transition: background-color .25s, color .25s, border-color .25s;
+  }
+  .chip:hover { border-color: rgb(255 255 255 / 0.55); }
+  .chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--color-paper); color: var(--color-ink); border-color: var(--color-paper); }
+  .light .chip { border-color: rgb(0 0 0 / 0.18); }
+  .light .chip:hover { border-color: rgb(0 0 0 / 0.5); }
+  .light .chip[aria-pressed="true"], .light .chip[aria-current="page"] { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); }
+
+  .light .field { border-bottom-color: rgb(0 0 0 / 0.22); color: var(--color-ink); }
+  .light .field::placeholder { color: rgb(0 0 0 / 0.4); }
+  .light .field:focus { border-bottom-color: var(--color-ink); }
+  .light select.field { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='black' stroke-width='1.4'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E"); }
+  .light select.field option { background: #fff; color: #000; }
+  .light :focus-visible { outline-color: var(--color-ink); }
+
+  /* Long-form text (articles, legal pages, case studies). */
+  .prose-v { font-size: 1.0625rem; line-height: 1.75; color: rgb(255 255 255 / 0.78); max-width: 44rem; }
+  .prose-v > * + * { margin-top: 1.25em; }
+  .prose-v h2 { margin-top: 2.2em; font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.03em; font-weight: 500; color: #fff; }
+  .prose-v h3 { margin-top: 1.8em; font-size: 1.3rem; letter-spacing: -0.02em; font-weight: 500; color: #fff; }
+  .prose-v ul, .prose-v ol { padding-left: 1.25rem; }
+  .prose-v ul { list-style: disc; }
+  .prose-v ol { list-style: decimal; }
+  .prose-v li + li { margin-top: .4em; }
+  .prose-v a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .prose-v strong { color: #fff; font-weight: 600; }
+  .prose-v blockquote { border-left: 2px solid rgb(255 255 255 / 0.4); padding-left: 1.25rem; font-size: 1.25rem; color: #fff; }
+  .light .prose-v { color: rgb(0 0 0 / 0.75); }
+  .light .prose-v h2, .light .prose-v h3, .light .prose-v a, .light .prose-v strong, .light .prose-v blockquote { color: #000; }
+
+  .placeholder-note {
+    display: inline-flex; align-items: center; gap: .5rem; border: 1px dashed rgb(232 199 154 / 0.6);
+    color: var(--color-tungsten); padding: .45rem .8rem; font-family: var(--font-mono); font-size: .68rem;
+    letter-spacing: .14em; text-transform: uppercase;
+  }
+  .light .placeholder-note { color: #8a5a1f; border-color: rgb(138 90 31 / 0.5); }
 }

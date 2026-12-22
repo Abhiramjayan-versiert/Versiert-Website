@@ -38,22 +38,24 @@ export function MaskLines({
   animateOnMount?: boolean;
 }) {
   const reduce = useReducedMotion();
+  // The outer wrapper (never clipped) is what's watched for scrolling into view. Watching the sliding line itself
+  // fails for long, multi-line text: hidden fully behind its mask, the browser never reports it as visible.
   return (
-    <span className={className}>
+    <motion.span
+      className={`block ${className}`}
+      initial={reduce ? false : "hidden"}
+      {...(animateOnMount ? { animate: "shown" } : { whileInView: "shown", viewport: { once: true, margin: "0px 0px -8% 0px" } })}
+    >
       {lines.map((line, i) => (
         <span key={i} className="block overflow-hidden pb-[0.06em] -mb-[0.06em]">
           <motion.span
             className={`block will-change-transform ${lineClassName}`}
-            initial={reduce ? false : { y: "105%" }}
-            {...(animateOnMount
-              ? { animate: { y: "0%" } }
-              : { whileInView: { y: "0%" }, viewport: { once: true, margin: "0px 0px -8% 0px" } })}
-            transition={{ duration: 1.1, delay: delay + i * stagger, ease: [0.22, 1, 0.36, 1] }}
+            variants={{ hidden: { y: "105%" }, shown: { y: "0%", transition: { duration: 1.1, delay: delay + i * stagger, ease: [0.22, 1, 0.36, 1] } } }}
           >
             {line}
           </motion.span>
         </span>
       ))}
-    </span>
+    </motion.span>
   );
 }

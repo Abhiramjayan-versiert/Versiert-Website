@@ -2,80 +2,60 @@ import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import "@/styles/globals.css";
-import { site } from "@/lib/site";
+import { getBlocks } from "@/lib/cms";
+import { SITE_URL } from "@/lib/seo";
+import { Header } from "@/components/site/Header";
+import { Footer } from "@/components/site/Footer";
+import { CookieConsent, FloatingTop, WhatsAppButton } from "@/components/site/ClientBits";
+import { JsonLd } from "@/components/site/ui";
 
-const title = `${site.name} — Creative Production Studio in Trivandrum, Kerala`;
+export async function generateMetadata(): Promise<Metadata> {
+  const s = (await getBlocks()).settings;
+  const title = `${s.brand} | Branding, Marketing, Automations & Custom AI`;
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: title, template: `%s | ${s.brand}` },
+    description: s.description,
+    applicationName: s.brand,
+    authors: [{ name: s.legalName }],
+    creator: s.legalName,
+    openGraph: { type: "website", locale: "en_IN", siteName: s.brand, title, description: s.description },
+    twitter: { card: "summary_large_image", title, description: s.description },
+    formatDetection: { telephone: false },
+  };
+}
 
-export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: { default: title, template: `%s — ${site.name}` },
-  description: site.description,
-  applicationName: site.name,
-  keywords: [
-    "Versiert Media",
-    "media production company Trivandrum",
-    "video production Thiruvananthapuram",
-    "ad film production Kerala",
-    "commercial video production",
-    "brand films",
-    "social media reels",
-    "photography Trivandrum",
-    "event coverage Kerala",
-    "podcast production",
-    "video editing",
-  ],
-  authors: [{ name: site.name }],
-  creator: site.name,
-  alternates: { canonical: "/" },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    url: "/",
-    siteName: site.name,
-    title,
-    description: site.description,
-  },
-  twitter: { card: "summary_large_image", title, description: site.description },
-  robots: { index: true, follow: true },
-  formatDetection: { telephone: false },
-};
+export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark", width: "device-width", initialScale: 1 };
 
-export const viewport: Viewport = {
-  themeColor: "#000000",
-  colorScheme: "dark",
-  width: "device-width",
-  initialScale: 1,
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: site.name,
-  url: site.url,
-  email: site.email,
-  description: site.description,
-  image: `${site.url}/opengraph-image.png`,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: site.location.city,
-    addressRegion: site.location.region,
-    addressCountry: "IN",
-  },
-  areaServed: "IN",
-};
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const s = (await getBlocks()).settings;
+  const sameAs = s.socials.map((x) => x.href).filter(Boolean);
+  const org = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: s.brand,
+    legalName: s.legalName,
+    url: SITE_URL,
+    logo: `${SITE_URL}/icon.svg`,
+    email: s.email,
+    ...(s.phone ? { telephone: s.phone } : {}),
+    description: s.description,
+    address: { "@type": "PostalAddress", ...(s.address ? { streetAddress: s.address } : {}), addressLocality: s.city, addressRegion: s.region, addressCountry: "IN" },
+    ...(sameAs.length ? { sameAs } : {}),
+  };
   return (
-    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en-IN" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="font-sans antialiased">
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-black"
-        >
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-black">
           Skip to content
         </a>
-        {children}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <Header brand={s.brand} />
+        <main id="main">{children}</main>
+        <Footer s={s} />
+        <FloatingTop />
+        {s.whatsapp && <WhatsAppButton number={s.whatsapp} />}
+        <CookieConsent />
+        <JsonLd data={org} />
       </body>
     </html>
   );
