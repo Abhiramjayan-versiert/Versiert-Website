@@ -5,6 +5,7 @@ import { pageMeta } from "@/lib/seo";
 import { CtaBand, EmptyState, PageHero } from "@/components/site/ui";
 import { TeamGrid } from "@/components/site/Grids";
 import { PersonCard } from "@/components/site/cards";
+import { Leadership } from "@/components/site/Leadership";
 
 export async function generateMetadata() {
   const { blocks } = await getSite();
@@ -30,6 +31,7 @@ export default async function People() {
           </Link>
         </nav>
       </PageHero>
+      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.legalName} />
       {featured.length > 0 && (
         <section className="section-tight border-b border-fg/10" aria-label="Featured">
           <div className="container-x grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3">

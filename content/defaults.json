@@ -16,10 +16,22 @@
     "businessHours": "",
     "mapsEmbedUrl": "",
     "socials": [
-      { "label": "Instagram", "href": "" },
-      { "label": "LinkedIn", "href": "" },
-      { "label": "YouTube", "href": "" },
-      { "label": "Behance", "href": "" }
+      {
+        "label": "Instagram",
+        "href": ""
+      },
+      {
+        "label": "LinkedIn",
+        "href": ""
+      },
+      {
+        "label": "YouTube",
+        "href": ""
+      },
+      {
+        "label": "Behance",
+        "href": ""
+      }
     ],
     "companyProfilePdf": "",
     "pressKitUrl": "",
@@ -28,14 +40,28 @@
   },
   "home": {
     "eyebrow": "Branding · Marketing · Automations · Custom AI",
-    "headline": ["Creative", "thinking.", "Intelligent", "execution."],
+    "headline": [
+      "Creative",
+      "thinking.",
+      "Intelligent",
+      "execution."
+    ],
     "supporting": "VERSIERT brings brand, marketing, automation and AI under one roof, so the way a business looks, speaks and works moves in the same direction.",
-    "primaryCta": { "label": "See our work", "href": "/work" },
-    "secondaryCta": { "label": "Start a project", "href": "/contact?type=project" },
+    "primaryCta": {
+      "label": "See our work",
+      "href": "/work"
+    },
+    "secondaryCta": {
+      "label": "Start a project",
+      "href": "/contact?type=project"
+    },
     "heroImage": "",
     "heroVideo": "",
     "statement": "Most businesses don't need more noise. They need a clear identity, a message that lands and systems that quietly do the work. That's what we build.",
-    "closingHeading": ["Good things start", "with a conversation."],
+    "closingHeading": [
+      "Good things start",
+      "with a conversation."
+    ],
     "closingText": "Tell us what you're building. We'll help you find the right way to get there."
   },
   "services": [
@@ -44,36 +70,83 @@
       "title": "Branding",
       "tagline": "Identities with a point of view.",
       "description": "We define what a business stands for and give it a look, a voice and a system that stay consistent everywhere it shows up.",
-      "offerings": ["Brand strategy", "Brand identity development", "Logo design", "Complete brand identity systems", "Brand guidelines", "Creative collateral"],
-      "outcomes": ["A clear position in the market", "An identity people recognise", "Guidelines your team can actually use"]
+      "offerings": [
+        "Brand strategy",
+        "Brand identity development",
+        "Logo design",
+        "Complete brand identity systems",
+        "Brand guidelines",
+        "Creative collateral"
+      ],
+      "outcomes": [
+        "A clear position in the market",
+        "An identity people recognise",
+        "Guidelines your team can actually use"
+      ]
     },
     {
       "slug": "marketing",
       "title": "Marketing",
       "tagline": "Content and campaigns that earn attention.",
       "description": "From social media to campaigns and video production, we create content with a purpose and measure it against the goals that matter to the business.",
-      "offerings": ["Social media management", "Content creation", "Video production", "Marketing campaigns", "Influencer collaborations", "Digital marketing strategy"],
-      "outcomes": ["Consistent, recognisable content", "Campaigns tied to business objectives", "Reporting that explains what worked"]
+      "offerings": [
+        "Social media management",
+        "Content creation",
+        "Video production",
+        "Marketing campaigns",
+        "Influencer collaborations",
+        "Digital marketing strategy"
+      ],
+      "outcomes": [
+        "Consistent, recognisable content",
+        "Campaigns tied to business objectives",
+        "Reporting that explains what worked"
+      ]
     },
     {
       "slug": "automations",
       "title": "Automations",
       "tagline": "Systems that do the repetitive work.",
       "description": "We map how work actually moves through a business and automate the steps that waste time: leads, follow-ups, CRM updates, messages and reports.",
-      "offerings": ["Business workflow automation", "CRM automation", "WhatsApp automation", "Lead management systems", "API integrations", "Custom business workflows"],
-      "outcomes": ["Fewer manual steps", "Faster responses to customers", "One source of truth for your data"]
+      "offerings": [
+        "Business workflow automation",
+        "CRM automation",
+        "WhatsApp automation",
+        "Lead management systems",
+        "API integrations",
+        "Custom business workflows"
+      ],
+      "outcomes": [
+        "Fewer manual steps",
+        "Faster responses to customers",
+        "One source of truth for your data"
+      ]
     },
     {
       "slug": "custom-ai",
       "title": "Custom AI Services",
       "tagline": "AI that fits how you work.",
       "description": "We design and build AI assistants, agents and applications around a business's own processes and data, with a clear purpose rather than novelty.",
-      "offerings": ["AI chatbot development", "Custom AI assistants", "AI agent development", "Business AI integration", "Document intelligence", "Custom AI-powered applications"],
-      "outcomes": ["Answers and actions in seconds", "Knowledge your team can query", "AI with clear boundaries and oversight"]
+      "offerings": [
+        "AI chatbot development",
+        "Custom AI assistants",
+        "AI agent development",
+        "Business AI integration",
+        "Document intelligence",
+        "Custom AI-powered applications"
+      ],
+      "outcomes": [
+        "Answers and actions in seconds",
+        "Knowledge your team can query",
+        "AI with clear boundaries and oversight"
+      ]
     }
   ],
   "story": {
-    "heading": ["Our", "story."],
+    "heading": [
+      "Our",
+      "story."
+    ],
     "intro": "VERSIERT (Versiert Solutions LLP) is a creative and technology company based in Thiruvananthapuram, Kerala.",
     "body": [
       "We started with a simple observation: the way a business looks, how it markets itself and how it actually runs are usually handled by different people who never talk to each other. The result is a brand that says one thing, marketing that says another, and operations that can't keep up with either.",
@@ -86,19 +159,49 @@
     "mission": "To empower businesses through creativity, strategic thinking and intelligent technology, building solutions that create meaningful and lasting impact.",
     "vision": "To be a trusted force in a changing business landscape, where creativity and technology work together to shape better brands, smarter businesses and new possibilities.",
     "beliefs": [
-      { "title": "Clarity beats volume.", "text": "A business with a clear idea of who it is will outlast one that is simply louder." },
-      { "title": "Creativity needs a purpose.", "text": "Good ideas are measured by what they change for the business, not by how clever they look." },
-      { "title": "Technology should feel invisible.", "text": "The best systems remove effort quietly. People should notice the result, not the machinery." },
-      { "title": "Trust is built in the details.", "text": "Deadlines kept, numbers explained, decisions documented. Small things, done consistently." }
+      {
+        "title": "Clarity beats volume.",
+        "text": "A business with a clear idea of who it is will outlast one that is simply louder."
+      },
+      {
+        "title": "Creativity needs a purpose.",
+        "text": "Good ideas are measured by what they change for the business, not by how clever they look."
+      },
+      {
+        "title": "Technology should feel invisible.",
+        "text": "The best systems remove effort quietly. People should notice the result, not the machinery."
+      },
+      {
+        "title": "Trust is built in the details.",
+        "text": "Deadlines kept, numbers explained, decisions documented. Small things, done consistently."
+      }
     ],
     "philosophy": "We think of a business as one connected system. The brand sets the promise, marketing carries it to people, and automation and AI make sure the business can keep that promise at scale. When the four work together, growth stops being a series of disconnected projects.",
     "values": [
-      { "title": "Creativity", "text": "Original thinking applied to real problems, never decoration for its own sake." },
-      { "title": "Integrity", "text": "Honest advice, transparent pricing and work we are willing to put our name to." },
-      { "title": "Innovation", "text": "We keep learning the tools that matter and use them where they genuinely help." },
-      { "title": "Precision", "text": "Every frame, word and workflow is considered. Details are where quality lives." },
-      { "title": "Collaboration", "text": "The best results come from working with clients, not just for them." },
-      { "title": "Continuous Growth", "text": "For our clients, our people and ourselves: always a little better than last time." }
+      {
+        "title": "Creativity",
+        "text": "Original thinking applied to real problems, never decoration for its own sake."
+      },
+      {
+        "title": "Integrity",
+        "text": "Honest advice, transparent pricing and work we are willing to put our name to."
+      },
+      {
+        "title": "Innovation",
+        "text": "We keep learning the tools that matter and use them where they genuinely help."
+      },
+      {
+        "title": "Precision",
+        "text": "Every frame, word and workflow is considered. Details are where quality lives."
+      },
+      {
+        "title": "Collaboration",
+        "text": "The best results come from working with clients, not just for them."
+      },
+      {
+        "title": "Continuous Growth",
+        "text": "For our clients, our people and ourselves: always a little better than last time."
+      }
     ],
     "commitment": [
       "We will be clear about what we can deliver, by when, and at what cost.",
@@ -107,10 +210,22 @@
       "We will keep improving how we work, and tell you when we get something wrong."
     ],
     "howWeWork": [
-      { "title": "Listen first", "text": "We start by understanding the business, its audience and what success looks like." },
-      { "title": "Think in systems", "text": "We look at how brand, marketing and operations connect before recommending anything." },
-      { "title": "Build with care", "text": "Strategy, design, content and technology are made by people who care about the craft." },
-      { "title": "Measure and refine", "text": "We review results honestly and improve what we've built over time." }
+      {
+        "title": "Listen first",
+        "text": "We start by understanding the business, its audience and what success looks like."
+      },
+      {
+        "title": "Think in systems",
+        "text": "We look at how brand, marketing and operations connect before recommending anything."
+      },
+      {
+        "title": "Build with care",
+        "text": "Strategy, design, content and technology are made by people who care about the craft."
+      },
+      {
+        "title": "Measure and refine",
+        "text": "We review results honestly and improve what we've built over time."
+      }
     ],
     "ctaHeading": "Build something meaningful with us.",
     "ctaText": "If this is how you'd like your business to work, let's talk."
@@ -118,80 +233,247 @@
   "approach": {
     "intro": "Branding, marketing, automation and AI are usually bought separately. We design them to work as one system.",
     "pillars": [
-      { "slug": "branding", "role": "Defines the promise", "text": "Strategy and identity decide who the business is and how it should be recognised." },
-      { "slug": "marketing", "role": "Carries it to people", "text": "Content and campaigns turn that identity into attention, trust and enquiries." },
-      { "slug": "automations", "role": "Keeps the promise at scale", "text": "Workflows make sure every lead, customer and task is handled quickly and consistently." },
-      { "slug": "custom-ai", "role": "Multiplies what the team can do", "text": "AI assistants and agents take on research, answers and routine decisions, with people in control." }
+      {
+        "slug": "branding",
+        "role": "Defines the promise",
+        "text": "Strategy and identity decide who the business is and how it should be recognised."
+      },
+      {
+        "slug": "marketing",
+        "role": "Carries it to people",
+        "text": "Content and campaigns turn that identity into attention, trust and enquiries."
+      },
+      {
+        "slug": "automations",
+        "role": "Keeps the promise at scale",
+        "text": "Workflows make sure every lead, customer and task is handled quickly and consistently."
+      },
+      {
+        "slug": "custom-ai",
+        "role": "Multiplies what the team can do",
+        "text": "AI assistants and agents take on research, answers and routine decisions, with people in control."
+      }
     ],
     "steps": [
-      { "no": "01", "title": "Understand", "text": "Understand the business, its audience, its operations and its objectives." },
-      { "no": "02", "title": "Design", "text": "Shape the brand direction, the message and the systems that support them." },
-      { "no": "03", "title": "Build", "text": "Produce the identity, the content, the automations and the AI tools." },
-      { "no": "04", "title": "Launch & improve", "text": "Deliver, measure and refine, so the work keeps paying back." }
+      {
+        "no": "01",
+        "title": "Understand",
+        "text": "Understand the business, its audience, its operations and its objectives."
+      },
+      {
+        "no": "02",
+        "title": "Design",
+        "text": "Shape the brand direction, the message and the systems that support them."
+      },
+      {
+        "no": "03",
+        "title": "Build",
+        "text": "Produce the identity, the content, the automations and the AI tools."
+      },
+      {
+        "no": "04",
+        "title": "Launch & improve",
+        "text": "Deliver, measure and refine, so the work keeps paying back."
+      }
     ]
   },
   "culture": {
     "intro": "We're building a place where curious people do the best work of their careers.",
     "principles": [
-      { "title": "Ownership", "text": "Everyone owns their work from the first idea to the final detail." },
-      { "title": "Craft over shortcuts", "text": "We would rather do fewer things properly than many things quickly." },
-      { "title": "Learning in the open", "text": "We share what we learn, including what didn't work." },
-      { "title": "Respect for time", "text": "Clear briefs, honest timelines and no unnecessary meetings." },
-      { "title": "Room to grow", "text": "New skills, new responsibilities and work that stretches you." }
+      {
+        "title": "Ownership",
+        "text": "Everyone owns their work from the first idea to the final detail."
+      },
+      {
+        "title": "Craft over shortcuts",
+        "text": "We would rather do fewer things properly than many things quickly."
+      },
+      {
+        "title": "Learning in the open",
+        "text": "We share what we learn, including what didn't work."
+      },
+      {
+        "title": "Respect for time",
+        "text": "Clear briefs, honest timelines and no unnecessary meetings."
+      },
+      {
+        "title": "Room to grow",
+        "text": "New skills, new responsibilities and work that stretches you."
+      }
     ]
   },
   "industries": {
     "intro": "Our services are built to adapt to the way different industries work. These are the sectors we are equipped to serve; project examples appear only where we have completed verified work.",
     "items": [
-      { "name": "Retail & e-commerce", "text": "Brand identity, product content and automated customer journeys." },
-      { "name": "Hospitality & food", "text": "Visual storytelling, social content and booking or enquiry workflows." },
-      { "name": "Real estate", "text": "Project branding, video, lead capture and follow-up automation." },
-      { "name": "Education", "text": "Institutional branding, campaigns and AI assistants for enquiries." },
-      { "name": "Healthcare & wellness", "text": "Trustworthy brands, patient communication and appointment workflows." },
-      { "name": "Professional services", "text": "Positioning, thought-leadership content and CRM automation." },
-      { "name": "Startups & technology", "text": "Launch branding, growth marketing and AI-powered products." },
-      { "name": "Creators & personal brands", "text": "Identity, content systems and audience automation." }
+      {
+        "name": "Retail & e-commerce",
+        "text": "Brand identity, product content and automated customer journeys."
+      },
+      {
+        "name": "Hospitality & food",
+        "text": "Visual storytelling, social content and booking or enquiry workflows."
+      },
+      {
+        "name": "Real estate",
+        "text": "Project branding, video, lead capture and follow-up automation."
+      },
+      {
+        "name": "Education",
+        "text": "Institutional branding, campaigns and AI assistants for enquiries."
+      },
+      {
+        "name": "Healthcare & wellness",
+        "text": "Trustworthy brands, patient communication and appointment workflows."
+      },
+      {
+        "name": "Professional services",
+        "text": "Positioning, thought-leadership content and CRM automation."
+      },
+      {
+        "name": "Startups & technology",
+        "text": "Launch branding, growth marketing and AI-powered products."
+      },
+      {
+        "name": "Creators & personal brands",
+        "text": "Identity, content systems and audience automation."
+      }
     ]
   },
   "people": {
-    "heading": ["The people", "behind VERSIERT."],
-    "intro": "Strategists, designers, storytellers and engineers who care about doing good work.",
-    "departments": [
-      { "id": "leadership", "label": "Leadership & Management" },
-      { "id": "branding", "label": "Branding & Creative" },
-      { "id": "marketing", "label": "Marketing & Media" },
-      { "id": "technology", "label": "Automation & Technology" },
-      { "id": "ai", "label": "AI Development" },
-      { "id": "operations", "label": "Operations & Administration" }
+    "heading": [
+      "The people",
+      "behind VERSIERT."
     ],
-    "networkHeading": ["Join our", "network."],
+    "intro": "Strategists, designers, storytellers and engineers who care about doing good work.",
+    "leadershipHeading": [
+      "Leadership."
+    ],
+    "leadership": [
+      {
+        "name": "Abhiram Jayan",
+        "title": "Creative Director",
+        "photo": ""
+      },
+      {
+        "name": "Nanda Krishnan P",
+        "title": "Director, Operations",
+        "photo": ""
+      }
+    ],
+    "departments": [
+      {
+        "id": "leadership",
+        "label": "Leadership & Management"
+      },
+      {
+        "id": "branding",
+        "label": "Branding & Creative"
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing & Media"
+      },
+      {
+        "id": "technology",
+        "label": "Automation & Technology"
+      },
+      {
+        "id": "ai",
+        "label": "AI Development"
+      },
+      {
+        "id": "operations",
+        "label": "Operations & Administration"
+      }
+    ],
+    "networkHeading": [
+      "Join our",
+      "network."
+    ],
     "networkText": "We regularly collaborate with independent photographers, filmmakers, designers, writers, developers and AI specialists. If you'd like to be considered for future projects, introduce yourself.",
-    "networkRoles": ["Photographer", "Videographer / Filmmaker", "Editor / Colourist", "Designer", "Copywriter", "Developer", "Automation specialist", "AI engineer", "Model / Talent", "Other"]
+    "networkRoles": [
+      "Photographer",
+      "Videographer / Filmmaker",
+      "Editor / Colourist",
+      "Designer",
+      "Copywriter",
+      "Developer",
+      "Automation specialist",
+      "AI engineer",
+      "Model / Talent",
+      "Other"
+    ]
   },
   "careers": {
-    "heading": ["Build your next", "chapter with", "VERSIERT."],
+    "heading": [
+      "Build your next",
+      "chapter with",
+      "VERSIERT."
+    ],
     "supporting": "We're always interested in meeting curious minds, creative thinkers and people who enjoy building meaningful things.",
     "why": [
-      { "title": "Work that matters", "text": "Real clients, real problems and work you'll be proud to show." },
-      { "title": "Four disciplines, one team", "text": "Learn how branding, marketing, automation and AI fit together." },
-      { "title": "Ownership early", "text": "Responsibility from day one, with support when you need it." },
-      { "title": "Room to grow", "text": "Clear feedback, new skills and space to take on more." }
+      {
+        "title": "Work that matters",
+        "text": "Real clients, real problems and work you'll be proud to show."
+      },
+      {
+        "title": "Four disciplines, one team",
+        "text": "Learn how branding, marketing, automation and AI fit together."
+      },
+      {
+        "title": "Ownership early",
+        "text": "Responsibility from day one, with support when you need it."
+      },
+      {
+        "title": "Room to grow",
+        "text": "Clear feedback, new skills and space to take on more."
+      }
     ],
     "life": "Life at VERSIERT is a mix of creative sessions, problem-solving and building. We work closely, share openly and celebrate good work.",
-    "departments": ["Branding & Graphic Design", "Digital Marketing", "Content Creation", "Video Production & Editing", "Photography", "Social Media Management", "Automation Development", "AI Engineering", "Web Development", "Business Development", "Operations"],
+    "departments": [
+      "Branding & Graphic Design",
+      "Digital Marketing",
+      "Content Creation",
+      "Video Production & Editing",
+      "Photography",
+      "Social Media Management",
+      "Automation Development",
+      "AI Engineering",
+      "Web Development",
+      "Business Development",
+      "Operations"
+    ],
     "internships": "We offer internships for students and recent graduates who want hands-on experience. Interns work on real projects with guidance from the team.",
     "freelance": "Independent professionals can join our network and be considered for projects that match their skills.",
     "general": "Don't see the right opening? Send a general application and tell us what you'd like to do.",
     "faq": [
-      { "q": "How does the application process work?", "a": "Apply online with your details and resume. If your profile matches, we'll contact you to arrange a conversation, followed by an interview or a short task where relevant." },
-      { "q": "Do you hire freshers and interns?", "a": "Yes. Many roles are open to people early in their career, and we run internships when we can give interns proper guidance." },
-      { "q": "Can I apply for more than one role?", "a": "Yes, but please apply to the roles that genuinely match your skills." },
-      { "q": "Do you offer remote work?", "a": "It depends on the role. Each opening lists its location and work arrangement." },
-      { "q": "How will my information be used?", "a": "Only to assess your application for this and similar roles. See our Privacy Policy for details." }
+      {
+        "q": "How does the application process work?",
+        "a": "Apply online with your details and resume. If your profile matches, we'll contact you to arrange a conversation, followed by an interview or a short task where relevant."
+      },
+      {
+        "q": "Do you hire freshers and interns?",
+        "a": "Yes. Many roles are open to people early in their career, and we run internships when we can give interns proper guidance."
+      },
+      {
+        "q": "Can I apply for more than one role?",
+        "a": "Yes, but please apply to the roles that genuinely match your skills."
+      },
+      {
+        "q": "Do you offer remote work?",
+        "a": "It depends on the role. Each opening lists its location and work arrangement."
+      },
+      {
+        "q": "How will my information be used?",
+        "a": "Only to assess your application for this and similar roles. See our Privacy Policy for details."
+      }
     ]
   },
   "pricing": {
-    "heading": ["The right solutions.", "The right investment."],
+    "heading": [
+      "The right solutions.",
+      "The right investment."
+    ],
     "supporting": "Every business has different goals. Let's find the right combination of creative, marketing and technology solutions for yours.",
     "modes": {
       "quote": "Custom quotation",
@@ -202,65 +484,182 @@
       "consultation": "Consultation-based"
     },
     "faq": [
-      { "q": "How does VERSIERT determine project pricing?", "a": "Pricing depends on scope, complexity, timelines and the level of ongoing support. After understanding your goals, we prepare a quotation that lists exactly what is included." },
-      { "q": "Do you offer customised packages?", "a": "Yes. Most engagements are tailored, and packages can be adjusted to your priorities and budget." },
-      { "q": "Can I combine multiple services?", "a": "Yes. Combining branding, marketing, automation and AI is where we add the most value, and we plan combined engagements as one system." },
-      { "q": "Do you offer monthly retainers?", "a": "Yes, for ongoing work such as social media, content, campaign management and automation support." },
-      { "q": "Can I request an individual service?", "a": "Of course. You can engage us for a single service, such as a logo, a campaign or one automation." },
-      { "q": "How does the consultation process work?", "a": "Request a consultation and our team will confirm a time with you. We'll discuss your goals, answer questions and suggest the right next steps." },
-      { "q": "Do you work with startups and established businesses?", "a": "Yes. We work with startups, small and medium businesses, established enterprises, creators and organisations." },
-      { "q": "How can I get a quotation?", "a": "Use \"Connect with our sales team\" on this page or the contact form. Share your requirements and we'll respond with next steps." }
+      {
+        "q": "How does VERSIERT determine project pricing?",
+        "a": "Pricing depends on scope, complexity, timelines and the level of ongoing support. After understanding your goals, we prepare a quotation that lists exactly what is included."
+      },
+      {
+        "q": "Do you offer customised packages?",
+        "a": "Yes. Most engagements are tailored, and packages can be adjusted to your priorities and budget."
+      },
+      {
+        "q": "Can I combine multiple services?",
+        "a": "Yes. Combining branding, marketing, automation and AI is where we add the most value, and we plan combined engagements as one system."
+      },
+      {
+        "q": "Do you offer monthly retainers?",
+        "a": "Yes, for ongoing work such as social media, content, campaign management and automation support."
+      },
+      {
+        "q": "Can I request an individual service?",
+        "a": "Of course. You can engage us for a single service, such as a logo, a campaign or one automation."
+      },
+      {
+        "q": "How does the consultation process work?",
+        "a": "Request a consultation and our team will confirm a time with you. We'll discuss your goals, answer questions and suggest the right next steps."
+      },
+      {
+        "q": "Do you work with startups and established businesses?",
+        "a": "Yes. We work with startups, small and medium businesses, established enterprises, creators and organisations."
+      },
+      {
+        "q": "How can I get a quotation?",
+        "a": "Use \"Connect with our sales team\" on this page or the contact form. Share your requirements and we'll respond with next steps."
+      }
     ],
-    "closingHeading": ["Let's find the", "right way forward."],
+    "closingHeading": [
+      "Let's find the",
+      "right way forward."
+    ],
     "closingText": "Tell us what you're building. Our team will help you identify the right services and engagement model."
   },
   "contact": {
-    "heading": ["Good things start", "with a conversation."],
+    "heading": [
+      "Good things start",
+      "with a conversation."
+    ],
     "supporting": "Whether you're starting a project, exploring a partnership or just have a question, we'd like to hear from you.",
-    "budgets": ["Under ₹50,000", "₹50,000 – ₹1,50,000", "₹1,50,000 – ₹5,00,000", "₹5,00,000 – ₹15,00,000", "₹15,00,000+", "Not sure yet"],
-    "timelines": ["As soon as possible", "Within a month", "1–3 months", "3–6 months", "Flexible"]
+    "budgets": [
+      "Under ₹50,000",
+      "₹50,000 – ₹1,50,000",
+      "₹1,50,000 – ₹5,00,000",
+      "₹5,00,000 – ₹15,00,000",
+      "₹15,00,000+",
+      "Not sure yet"
+    ],
+    "timelines": [
+      "As soon as possible",
+      "Within a month",
+      "1–3 months",
+      "3–6 months",
+      "Flexible"
+    ]
   },
   "insights": {
-    "heading": ["News &", "insights."],
+    "heading": [
+      "News &",
+      "insights."
+    ],
     "intro": "Company updates and perspectives on branding, marketing, automation and AI.",
     "categories": [
-      { "id": "company", "label": "Company updates" },
-      { "id": "industry", "label": "Industry insights" },
-      { "id": "branding", "label": "Branding" },
-      { "id": "marketing", "label": "Marketing" },
-      { "id": "ai-automation", "label": "AI & automation" },
-      { "id": "projects", "label": "Project announcements" },
-      { "id": "events", "label": "Events" }
+      {
+        "id": "company",
+        "label": "Company updates"
+      },
+      {
+        "id": "industry",
+        "label": "Industry insights"
+      },
+      {
+        "id": "branding",
+        "label": "Branding"
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing"
+      },
+      {
+        "id": "ai-automation",
+        "label": "AI & automation"
+      },
+      {
+        "id": "projects",
+        "label": "Project announcements"
+      },
+      {
+        "id": "events",
+        "label": "Events"
+      }
     ]
   },
   "work": {
-    "heading": ["Selected work.", "Real execution."],
+    "heading": [
+      "Selected work.",
+      "Real execution."
+    ],
     "intro": "Brands, campaigns, content, automations and AI solutions, produced end to end.",
     "categories": [
-      { "id": "branding", "label": "Branding" },
-      { "id": "campaigns", "label": "Marketing Campaigns" },
-      { "id": "social", "label": "Social Media" },
-      { "id": "video", "label": "Video Production" },
-      { "id": "photography", "label": "Photography" },
-      { "id": "creative-direction", "label": "Creative Direction" },
-      { "id": "automation", "label": "Automation Projects" },
-      { "id": "ai", "label": "AI Solutions" },
-      { "id": "web", "label": "Website & Digital Experiences" }
+      {
+        "id": "branding",
+        "label": "Branding"
+      },
+      {
+        "id": "campaigns",
+        "label": "Marketing Campaigns"
+      },
+      {
+        "id": "social",
+        "label": "Social Media"
+      },
+      {
+        "id": "video",
+        "label": "Video Production"
+      },
+      {
+        "id": "photography",
+        "label": "Photography"
+      },
+      {
+        "id": "creative-direction",
+        "label": "Creative Direction"
+      },
+      {
+        "id": "automation",
+        "label": "Automation Projects"
+      },
+      {
+        "id": "ai",
+        "label": "AI Solutions"
+      },
+      {
+        "id": "web",
+        "label": "Website & Digital Experiences"
+      }
     ]
   },
   "clients": {
-    "heading": ["Built on", "collaboration."],
+    "heading": [
+      "Built on",
+      "collaboration."
+    ],
     "intro": "Businesses and organisations we've had the privilege of working with. Every name here is shown with the client's permission.",
     "categories": [
-      { "id": "startup", "label": "Startups" },
-      { "id": "sme", "label": "Small & medium businesses" },
-      { "id": "enterprise", "label": "Established enterprises" },
-      { "id": "creator", "label": "Creators & personal brands" },
-      { "id": "organisation", "label": "Organisations & institutions" }
+      {
+        "id": "startup",
+        "label": "Startups"
+      },
+      {
+        "id": "sme",
+        "label": "Small & medium businesses"
+      },
+      {
+        "id": "enterprise",
+        "label": "Established enterprises"
+      },
+      {
+        "id": "creator",
+        "label": "Creators & personal brands"
+      },
+      {
+        "id": "organisation",
+        "label": "Organisations & institutions"
+      }
     ]
   },
   "partners": {
-    "heading": ["Partners."],
+    "heading": [
+      "Partners."
+    ],
     "intro": "We work with technology platforms, production partners and independent specialists. Partner details will be published here once agreements are in place.",
     "items": []
   },

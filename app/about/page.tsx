@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import { getSite } from "@/lib/cms";
+import { getPeople, getSite } from "@/lib/cms";
+import { Leadership } from "@/components/site/Leadership";
 import { pageMeta } from "@/lib/seo";
 import { CtaBand, PageHero } from "@/components/site/ui";
 import { Reveal } from "@/components/Reveal";
@@ -13,7 +14,7 @@ export async function generateMetadata() {
 }
 
 export default async function About() {
-  const { blocks } = await getSite();
+  const [{ blocks }, people] = await Promise.all([getSite(), getPeople()]);
   const pages = MAIN_NAV.find((g) => g.href === "/about")!.children!;
   return (
     <>
@@ -55,6 +56,7 @@ export default async function About() {
           </ul>
         </div>
       </section>
+      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.legalName} />
       <CtaBand heading={["Let's build", "something lasting."]} href="/contact" label="Talk to us" secondary={{ href: "/people", label: "Meet the team" }} />
     </>
   );
