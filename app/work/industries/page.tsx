@@ -19,15 +19,15 @@ export default async function Industries() {
       <PageHero path="/work/industries" eyebrow="Industries" heading={["Industries", "we serve."]} intro={ind.intro} />
       <section className="section">
         <div className="container-x">
-          <ul className="grid gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="grid gap-px overflow-hidden bg-fg/10 sm:grid-cols-2 lg:grid-cols-4">
             {ind.items.map((it, i) => {
               const n = workIn(it.name);
               return (
-                <li key={it.name} className="flex flex-col bg-black p-8">
+                <li key={it.name} className="flex flex-col bg-bg p-8">
                   <Reveal delay={(i % 4) * 0.05}>
-                    <span className="font-mono text-xs tracking-[0.2em] text-white/45">{String(i + 1).padStart(2, "0")}</span>
-                    <p className="mt-12 text-2xl font-medium tracking-[-0.03em]">{it.name}</p>
-                    <p className="mt-3 text-white/60">{it.text}</p>
+                    <span className="font-mono text-xs tracking-[0.2em] text-fg/45">{String(i + 1).padStart(2, "0")}</span>
+                    <p className="mt-12 text-2xl font-semibold tracking-[-0.03em] font-display">{it.name}</p>
+                    <p className="mt-3 text-fg/60">{it.text}</p>
                     {n > 0 && (
                       <Link href="/work/projects" className="mt-5 inline-block text-sm underline underline-offset-4">
                         {n} published {n === 1 ? "project" : "projects"}

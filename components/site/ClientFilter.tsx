@@ -39,7 +39,7 @@ export function ClientFilter({ clients, categories }: { clients: Client[]; categ
           </label>
         )}
       </div>
-      <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-3 lg:grid-cols-4">
+      <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden bg-fg/10 sm:grid-cols-3 lg:grid-cols-4">
         {list.map((c) => {
           const inner = (
             <>
@@ -48,11 +48,11 @@ export function ClientFilter({ clients, categories }: { clients: Client[]; categ
               ) : (
                 <span className="text-center text-lg font-medium">{c.name}</span>
               )}
-              <span className="absolute bottom-3 left-4 font-mono text-[0.6rem] uppercase tracking-[0.14em] text-white/40">{c.industry}</span>
+              <span className="absolute bottom-3 left-4 font-mono text-[0.6rem] uppercase tracking-[0.14em] text-fg/40">{c.industry}</span>
             </>
           );
           return (
-            <li key={c.slug} className="bg-black">
+            <li key={c.slug} className="bg-bg">
               {c.website ? (
                 <a href={c.website} target="_blank" rel="noopener noreferrer" className="group relative flex aspect-[4/3] items-center justify-center p-8" aria-label={`${c.name} (opens their website)`}>
                   {inner}

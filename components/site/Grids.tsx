@@ -17,7 +17,7 @@ export function PortfolioGrid({ projects, categories, initial = "all" }: { proje
   const right = list.filter((_, i) => i % 2 === 1);
   return (
     <>
-      <div className="-mx-[clamp(1.25rem,4vw,3.5rem)] overflow-x-auto px-[clamp(1.25rem,4vw,3.5rem)] [scrollbar-width:none] md:mx-0 md:px-0">
+      <div className="-mx-[clamp(1rem,4vw,3.5rem)] overflow-x-auto px-[clamp(1rem,4vw,3.5rem)] [scrollbar-width:none] md:mx-0 md:px-0">
         <ul className="flex w-max gap-2 md:w-auto md:flex-wrap" aria-label="Filter by category">
           <li>
             <button type="button" className="chip" aria-pressed={cat === "all"} onClick={() => setCat("all")}>
@@ -84,12 +84,12 @@ export function TeamGrid({ people, departments }: { people: Person[]; department
         </ul>
         <label className="relative block lg:w-72">
           <span className="sr-only">Search the team</span>
-          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-white/40" aria-hidden />
+          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-fg/40" aria-hidden />
           <input className="field pl-7" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search by name, role or skill" />
         </label>
       </div>
       {list.length === 0 ? (
-        <p className="mt-14 text-white/55">No one matches that search.</p>
+        <p className="mt-14 text-fg/55">No one matches that search.</p>
       ) : (
         <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-12 sm:grid-cols-3 lg:grid-cols-4">
           {list.map((p) => (
@@ -116,7 +116,7 @@ export function Directory({ people, departments }: { people: Person[]; departmen
       <div className="grid gap-6 sm:grid-cols-2">
         <label className="relative block">
           <span className="sr-only">Search by name</span>
-          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-black/40" aria-hidden />
+          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-fg/40" aria-hidden />
           <input className="field pl-7" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search by name or designation" />
         </label>
         <label className="block">
@@ -131,19 +131,19 @@ export function Directory({ people, departments }: { people: Person[]; departmen
           </select>
         </label>
       </div>
-      <p className="mt-8 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-black/50" aria-live="polite">
+      <p className="mt-8 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-fg/50" aria-live="polite">
         {list.length} {list.length === 1 ? "person" : "people"}
       </p>
-      <ul className="mt-4 divide-y divide-black/10 border-y border-black/10">
+      <ul className="mt-4 divide-y divide-black/10 border-y border-fg/10">
         {list.map((p) => (
           <li key={p.slug}>
             <Link href={`/people/${p.slug}`} className="grid grid-cols-[3rem_1fr] items-center gap-4 py-4 hover:bg-black/[0.03] sm:grid-cols-[3rem_2fr_2fr_2fr]">
-              <span className="relative h-12 w-12 overflow-hidden rounded-full bg-bone-2">
+              <span className="relative h-12 w-12 overflow-hidden bg-bg-2">
                 {p.photo_url && <Image src={p.photo_url} alt="" fill sizes="48px" className="object-cover" />}
               </span>
               <span className="font-medium">{p.name}</span>
-              <span className="col-start-2 text-sm text-black/60 sm:col-start-auto">{p.designation}</span>
-              <span className="col-start-2 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-black/50 sm:col-start-auto">{label(p.department)}</span>
+              <span className="col-start-2 text-sm text-fg/60 sm:col-start-auto">{p.designation}</span>
+              <span className="col-start-2 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-fg/50 sm:col-start-auto">{label(p.department)}</span>
             </Link>
           </li>
         ))}

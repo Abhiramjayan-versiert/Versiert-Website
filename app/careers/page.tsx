@@ -29,16 +29,16 @@ export default async function Careers() {
       </PageHero>
 
       {/* 1. Why work with us */}
-      <section className="section light" aria-labelledby="why">
+      <section className="section dark-band" aria-labelledby="why">
         <div className="container-x">
           <SectionHead light id="why" eyebrow="Why work with us?" heading={["Do the best work", "of your career."]} />
-          <ul className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-black/10 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-14 grid gap-px overflow-hidden bg-fg/10 sm:grid-cols-2 lg:grid-cols-4">
             {c.why.map((w, i) => (
-              <li key={w.title} className="bg-bone p-8">
+              <li key={w.title} className="bg-bg p-8">
                 <Reveal delay={i * 0.05}>
-                  <span className="font-mono text-xs text-black/45">0{i + 1}</span>
-                  <p className="mt-12 text-2xl font-medium tracking-[-0.03em]">{w.title}</p>
-                  <p className="mt-3 text-black/65">{w.text}</p>
+                  <span className="font-mono text-xs text-fg/45">0{i + 1}</span>
+                  <p className="mt-12 text-2xl font-semibold tracking-[-0.03em] font-display">{w.title}</p>
+                  <p className="mt-3 text-fg/65">{w.text}</p>
                 </Reveal>
               </li>
             ))}
@@ -49,7 +49,7 @@ export default async function Careers() {
       {/* 2-4. Life, culture, values */}
       <section className="section" aria-labelledby="life">
         <div className="container-x grid gap-14 lg:grid-cols-12">
-          <div className="relative aspect-[4/5] overflow-hidden bg-char lg:col-span-5">
+          <div className="relative aspect-[4/5] overflow-hidden bg-fg/[0.05] lg:col-span-5">
             <Image src="/images/about/about-2.webp" alt="" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
@@ -58,11 +58,11 @@ export default async function Careers() {
               {c.life}
             </h2>
             <p className="eyebrow mt-14">Our culture & what we value</p>
-            <ul className="mt-6 divide-y divide-white/12 border-y border-white/12">
+            <ul className="mt-6 divide-y divide-fg/12 border-y border-fg/12">
               {blocks.mission.values.map((v) => (
                 <li key={v.title} className="flex flex-col gap-1 py-4 sm:flex-row sm:gap-6">
                   <span className="w-48 shrink-0 font-medium">{v.title}</span>
-                  <span className="text-white/60">{v.text}</span>
+                  <span className="text-fg/60">{v.text}</span>
                 </li>
               ))}
             </ul>
@@ -74,7 +74,7 @@ export default async function Careers() {
       </section>
 
       {/* 5. Teams */}
-      <section className="section-tight border-y border-white/10" aria-labelledby="teams">
+      <section className="section-tight border-y border-fg/10" aria-labelledby="teams">
         <div className="container-x">
           <h2 id="teams" className="eyebrow">
             Teams & departments we hire for
@@ -94,13 +94,13 @@ export default async function Careers() {
         <div className="container-x">
           <SectionHead id="open" eyebrow="Current openings" heading={jobs.length ? ["Open", "positions."] : ["No open roles", "right now."]} />
           {jobs.length ? (
-            <ul className="mt-14 border-t border-white/12">
+            <ul className="mt-14 border-t border-fg/12">
               {jobs.map((j) => (
-                <li key={j.id} className="border-b border-white/12">
+                <li key={j.id} className="border-b border-fg/12">
                   <Link href={`/careers/${j.id}`} className="group grid gap-3 py-8 md:grid-cols-12 md:items-center">
-                    <span className="text-[clamp(1.5rem,2.8vw,2.3rem)] font-medium tracking-[-0.03em] md:col-span-6">{j.title}</span>
-                    <span className="text-white/60 md:col-span-2">{j.department}</span>
-                    <span className="text-white/60 md:col-span-2">{[EMPLOYMENT_TYPES[j.employment_type] ?? j.employment_type, j.work_arrangement || j.location].filter(Boolean).join(" · ")}</span>
+                    <span className="font-display text-[clamp(1.5rem,2.8vw,2.3rem)] font-semibold tracking-[-0.03em] font-display md:col-span-6">{j.title}</span>
+                    <span className="text-fg/60 md:col-span-2">{j.department}</span>
+                    <span className="text-fg/60 md:col-span-2">{[EMPLOYMENT_TYPES[j.employment_type] ?? j.employment_type, j.work_arrangement || j.location].filter(Boolean).join(" · ")}</span>
                     <span className="flex items-center gap-2 md:col-span-2 md:justify-end">
                       View role <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:rotate-45" aria-hidden />
                     </span>
@@ -109,22 +109,22 @@ export default async function Careers() {
               ))}
             </ul>
           ) : (
-            <p className="mt-8 max-w-xl text-lg text-white/65">We don&apos;t have an open position at the moment, but we&apos;re always happy to meet good people. Send a general application and we&apos;ll keep you in mind.</p>
+            <p className="mt-8 max-w-xl text-lg text-fg/65">We don&apos;t have an open position at the moment, but we&apos;re always happy to meet good people. Send a general application and we&apos;ll keep you in mind.</p>
           )}
         </div>
       </section>
 
       {/* 7-9. Internships, freelance, general */}
-      <section className="section light" aria-label="Other ways to join">
-        <div className="container-x grid gap-px overflow-hidden rounded-2xl bg-black/10 md:grid-cols-3">
+      <section className="section dark-band" aria-label="Other ways to join">
+        <div className="container-x grid gap-px overflow-hidden bg-fg/10 md:grid-cols-3">
           {[
             { t: "Internships", d: c.internships, href: "/careers/apply?type=internship", l: "Apply for an internship" },
             { t: "Freelance opportunities", d: c.freelance, href: "/people/join", l: "Join our network" },
             { t: "General applications", d: c.general, href: "/careers/apply", l: "Send a general application" },
           ].map((x) => (
-            <div key={x.t} className="flex flex-col bg-bone p-8 md:p-10">
-              <h2 className="text-2xl font-medium tracking-[-0.03em]">{x.t}</h2>
-              <p className="mt-3 flex-1 text-black/65">{x.d}</p>
+            <div key={x.t} className="flex flex-col bg-bg p-8 md:p-10">
+              <h2 className="text-2xl font-semibold tracking-[-0.03em] font-display">{x.t}</h2>
+              <p className="mt-3 flex-1 text-fg/65">{x.d}</p>
               <Link href={x.href} className="btn btn-dark mt-8 self-start">
                 {x.l} <ArrowUpRight className="h-4 w-4" aria-hidden />
               </Link>

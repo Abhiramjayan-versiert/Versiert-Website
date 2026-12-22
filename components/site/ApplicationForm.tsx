@@ -85,19 +85,19 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
 
   if (status.state === "sent")
     return (
-      <div className="rounded-2xl border border-black/15 p-8 md:p-10" role="status">
-        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-black text-white">
+      <div className=" border border-fg/15 p-8 md:p-10" role="status">
+        <span className="flex h-10 w-10 items-center justify-center bg-bg text-fg">
           <Check className="h-5 w-5" aria-hidden />
         </span>
-        <p className="mt-6 text-2xl font-medium tracking-[-0.02em] md:text-3xl">{network ? "Thanks for introducing yourself." : "Thank you. Your application has been received."}</p>
-        <p className="mt-3 text-black/60">
+        <p className="mt-6 text-2xl font-semibold tracking-[-0.02em] font-display md:text-3xl">{network ? "Thanks for introducing yourself." : "Thank you. Your application has been received."}</p>
+        <p className="mt-3 text-fg/60">
           {network ? "We'll be in touch when a project matches your skills." : "Our team reviews every application. If your profile matches, we'll contact you about next steps."}
         </p>
       </div>
     );
 
   const L = ({ k, children, optional }: { k: string; children: React.ReactNode; optional?: boolean }) => (
-    <label htmlFor={`${uid}-${k}`} className="block font-mono text-[0.68rem] uppercase tracking-[0.16em] text-black/55">
+    <label htmlFor={`${uid}-${k}`} className="block font-mono text-[0.68rem] uppercase tracking-[0.16em] text-fg/55">
       {children}
       {optional ? <span className="ml-1 normal-case tracking-normal opacity-70">(optional)</span> : <span aria-hidden> *</span>}
     </label>
@@ -143,7 +143,7 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
       </div>
       {openingId ? (
         <div>
-          <span className="block font-mono text-[0.68rem] uppercase tracking-[0.16em] text-black/55">Position applying for</span>
+          <span className="block font-mono text-[0.68rem] uppercase tracking-[0.16em] text-fg/55">Position applying for</span>
           <p className="field">{positionTitle}</p>
         </div>
       ) : network ? (
@@ -215,7 +215,7 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
           <button type="button" id={`${uid}-resume`} className="btn btn-outline-dark btn-sm" onClick={() => fileRef.current?.click()}>
             <FileText className="h-4 w-4" aria-hidden /> {file ? "Replace file" : "Choose file"}
           </button>
-          <span className="text-sm text-black/60">{file ? `${file.name} (${(file.size / 1024 / 1024).toFixed(1)} MB)` : "No file chosen"}</span>
+          <span className="text-sm text-fg/60">{file ? `${file.name} (${(file.size / 1024 / 1024).toFixed(1)} MB)` : "No file chosen"}</span>
           <input ref={fileRef} type="file" accept="application/pdf,.pdf" className="hidden" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
         </div>
         <Err k="resume" />
@@ -238,7 +238,7 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
         </label>
       </div>
       <div className="sm:col-span-2">
-        <label className="flex items-start gap-3 text-sm text-black/70">
+        <label className="flex items-start gap-3 text-sm text-fg/70">
           <input id={`${uid}-consent`} type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 h-4 w-4" />
           <span>
             I consent to VERSIERT storing my details and resume to assess this application and contact me about it. Applications are kept for up to 12 months; see the{" "}
@@ -251,7 +251,7 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
         <Err k="consent" />
       </div>
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-black/55">Fields marked * are required.</p>
+        <p className="text-sm text-fg/55">Fields marked * are required.</p>
         <button type="submit" className="btn btn-dark h-14 justify-center px-7" disabled={status.state === "sending"}>
           {status.state === "sending" ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : null}
           {status.state === "sending" ? "Sending…" : network ? "Join the network" : "Submit application"}

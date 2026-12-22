@@ -23,11 +23,11 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
         <div className="container-x">
           <Breadcrumbs path={`/people/${p.slug}`} last={p.name} />
           <div className="mt-12 grid gap-12 lg:grid-cols-12">
-            <div className="relative aspect-[4/5] overflow-hidden bg-char lg:col-span-5">
+            <div className="relative aspect-[4/5] overflow-hidden bg-fg/[0.05] lg:col-span-5">
               {p.photo_url ? (
                 <Image src={p.photo_url} alt={p.name} fill priority sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
               ) : (
-                <span className="absolute inset-0 flex items-center justify-center text-8xl font-medium text-white/15" aria-hidden>
+                <span className="absolute inset-0 flex items-center justify-center text-8xl font-medium text-fg/15" aria-hidden>
                   {p.name
                     .split(/\s+/)
                     .map((x) => x[0])
@@ -39,9 +39,9 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
             <div className="lg:col-span-6 lg:col-start-7">
               <p className="eyebrow">{dept}</p>
               <h1 className="heading mt-4 text-[clamp(2.75rem,6vw,5.5rem)]">{p.name}</h1>
-              {p.designation && <p className="mt-3 text-xl text-white/70">{p.designation}</p>}
-              {p.intro && <p className="mt-8 text-xl leading-relaxed text-white/85">{p.intro}</p>}
-              {p.bio && <Paras text={p.bio} className="mt-6 text-lg leading-relaxed text-white/65" />}
+              {p.designation && <p className="mt-3 text-xl text-fg/70">{p.designation}</p>}
+              {p.intro && <p className="mt-8 text-xl leading-relaxed text-fg/85">{p.intro}</p>}
+              {p.bio && <Paras text={p.bio} className="mt-6 text-lg leading-relaxed text-fg/65" />}
               {p.skills.length > 0 && (
                 <div className="mt-10">
                   <p className="eyebrow">Skills & expertise</p>
@@ -71,7 +71,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
                   </a>
                 )}
               </div>
-              <Link href="/people" className="mt-12 inline-block text-sm text-white/60 underline underline-offset-4 hover:text-white">
+              <Link href="/people" className="mt-12 inline-block text-sm text-fg/60 underline underline-offset-4 hover:text-fg">
                 Back to the team
               </Link>
             </div>

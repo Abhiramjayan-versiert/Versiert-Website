@@ -46,15 +46,15 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           </Link>
         </div>
       </PageHero>
-      <section className="section light">
+      <section className="section dark-band">
         <div className="container-x grid gap-14 lg:grid-cols-12">
-          <p className="text-[clamp(1.5rem,2.8vw,2.3rem)] font-medium leading-[1.2] tracking-[-0.03em] lg:col-span-7">{s.description}</p>
+          <p className="font-display text-[clamp(1.5rem,2.8vw,2.3rem)] font-medium leading-[1.2] tracking-[-0.03em] lg:col-span-7">{s.description}</p>
           <div className="lg:col-span-4 lg:col-start-9">
             <p className="eyebrow">What you get</p>
             <ul className="mt-5 space-y-3">
               {s.outcomes.map((o) => (
                 <li key={o} className="flex gap-3">
-                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-black" aria-hidden />
+                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-bg" aria-hidden />
                   {o}
                 </li>
               ))}
@@ -65,13 +65,13 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
       <section className="section" aria-labelledby="offer">
         <div className="container-x">
           <SectionHead id="offer" eyebrow="What we offer" heading={["Capabilities"]} />
-          <ol className="mt-14 border-t border-white/12">
+          <ol className="mt-14 border-t border-fg/12">
             {s.offerings.map((o, i) => (
-              <li key={o} className="border-b border-white/12">
+              <li key={o} className="border-b border-fg/12">
                 <Reveal y={14}>
                   <div className="flex items-baseline gap-6 py-7">
-                    <span className="w-10 font-mono text-xs text-white/45">0{i + 1}</span>
-                    <span className="text-[clamp(1.5rem,3vw,2.4rem)] font-medium tracking-[-0.035em]">{o}</span>
+                    <span className="w-10 font-mono text-xs text-fg/45">0{i + 1}</span>
+                    <span className="font-display text-[clamp(1.5rem,3vw,2.4rem)] font-medium tracking-[-0.035em]">{o}</span>
                   </div>
                 </Reveal>
               </li>
@@ -80,7 +80,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         </div>
       </section>
       {related.length > 0 && (
-        <section className="section border-t border-white/10" aria-labelledby="related">
+        <section className="section border-t border-fg/10" aria-labelledby="related">
           <div className="container-x">
             <SectionHead id="related" eyebrow="Related work" heading={[`${s.title} in practice`]} />
             <div className="mt-14 grid gap-14 md:grid-cols-2">
@@ -91,14 +91,14 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           </div>
         </section>
       )}
-      <section className="section-tight border-t border-white/10">
+      <section className="section-tight border-t border-fg/10">
         <div className="container-x">
           <p className="eyebrow">Other services</p>
           <ul className="mt-6 grid gap-3 md:grid-cols-3">
             {others.map((o) => (
               <li key={o.slug}>
-                <Link href={`/services/${o.slug}`} className="group flex items-center justify-between rounded-xl border border-white/12 p-6 hover:border-white/40">
-                  <span className="text-xl font-medium tracking-[-0.02em]">{o.title}</span>
+                <Link href={`/services/${o.slug}`} className="group flex items-center justify-between border border-fg/12 p-6 hover:border-fg/40">
+                  <span className="text-xl font-semibold tracking-[-0.02em] font-display">{o.title}</span>
                   <ArrowUpRight className="h-5 w-5 transition-transform duration-500 group-hover:rotate-45" aria-hidden />
                 </Link>
               </li>

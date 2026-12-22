@@ -26,7 +26,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
           <h1 className="display mt-10 text-[clamp(3rem,9vw,8.5rem)]">
             <MaskLines lines={c.heading} animateOnMount />
           </h1>
-          <p className="mt-8 max-w-2xl text-xl text-white/70">{c.supporting}</p>
+          <p className="mt-8 max-w-2xl text-xl text-fg/70">{c.supporting}</p>
         </div>
       </section>
       <section className="section-tight">
@@ -34,7 +34,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
           <aside className="space-y-10 lg:col-span-4" aria-label="Contact details">
             <div>
               <p className="eyebrow">Email</p>
-              <a href={`mailto:${s.email}`} className="link-line mt-3 inline-block break-all text-2xl font-medium tracking-[-0.02em]">
+              <a href={`mailto:${s.email}`} className="link-line mt-3 inline-block break-all text-2xl font-semibold tracking-[-0.02em] font-display">
                 {s.email}
               </a>
             </div>
@@ -56,7 +56,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
             )}
             <div>
               <p className="eyebrow">{s.address ? "Office" : "Location"}</p>
-              <address className="mt-3 not-italic leading-relaxed text-white/75">
+              <address className="mt-3 not-italic leading-relaxed text-fg/75">
                 {s.address && (
                   <>
                     {s.address}
@@ -69,7 +69,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
             {s.businessHours && (
               <div>
                 <p className="eyebrow">Business hours</p>
-                <p className="mt-3 whitespace-pre-line text-white/75">{s.businessHours}</p>
+                <p className="mt-3 whitespace-pre-line text-fg/75">{s.businessHours}</p>
               </div>
             )}
             {socials.length > 0 && (
@@ -78,7 +78,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
                 <ul className="mt-3 space-y-1.5">
                   {socials.map((x) => (
                     <li key={x.label}>
-                      <a href={x.href} target="_blank" rel="noopener noreferrer" className="link-line text-white/75 hover:text-white">
+                      <a href={x.href} target="_blank" rel="noopener noreferrer" className="link-line text-fg/75 hover:text-fg">
                         {x.label}
                       </a>
                     </li>

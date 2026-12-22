@@ -158,15 +158,15 @@ export function EnquiryForm({ endpoint, fallbackEmail, services, budgets, timeli
     }
   }
 
-  const muted = light ? "text-black/55" : "text-white/55";
+  const muted = light ? "text-fg/55" : "text-fg/55";
 
   if (status.state === "sent")
     return (
-      <div className={`rounded-2xl border p-8 md:p-10 ${light ? "border-black/15" : "border-white/15"}`} role="status">
-        <span className={`flex h-10 w-10 items-center justify-center rounded-full ${light ? "bg-black text-white" : "bg-white text-black"}`}>
+      <div className={` border p-8 md:p-10 ${light ? "border-fg/15" : "border-fg/15"}`} role="status">
+        <span className={`flex h-10 w-10 items-center justify-center ${light ? "bg-bg text-fg" : "bg-fg text-bg"}`}>
           <Check className="h-5 w-5" aria-hidden />
         </span>
-        <p className="mt-6 text-2xl font-medium tracking-[-0.02em] md:text-3xl">Thank you. Your message has reached our team.</p>
+        <p className="mt-6 text-2xl font-semibold tracking-[-0.02em] font-display md:text-3xl">Thank you. Your message has reached our team.</p>
         <p className={`mt-3 ${muted}`}>
           {sales === "consultation" && isSales ? "We'll confirm a time for your consultation " : "We'll get back to you "}
           {({ "Phone call": "by phone", WhatsApp: "on WhatsApp", "Video call": "to set up a video call" } as Record<string, string>)[isSales ? (v.method ?? "") : ""] ?? "by email"} as soon as we can.
@@ -229,7 +229,7 @@ export function EnquiryForm({ endpoint, fallbackEmail, services, budgets, timeli
       </fieldset>
 
       {!isSales && type === "careers" ? (
-        <div className={`sm:col-span-2 rounded-2xl border p-6 ${light ? "border-black/15" : "border-white/15"}`}>
+        <div className={`sm:col-span-2 border p-6 ${light ? "border-fg/15" : "border-fg/15"}`}>
           <p className="text-lg font-medium">Looking to join us?</p>
           <p className={`mt-2 ${muted}`}>Applications go through our careers page, so your details and resume reach the right team.</p>
           <div className="mt-5 flex flex-wrap gap-3">
@@ -402,7 +402,7 @@ export function EnquiryForm({ endpoint, fallbackEmail, services, budgets, timeli
             </label>
           </div>
           <div className="sm:col-span-2">
-            <label className={`flex items-start gap-3 text-sm ${light ? "text-black/70" : "text-white/70"}`}>
+            <label className={`flex items-start gap-3 text-sm ${light ? "text-fg/70" : "text-fg/70"}`}>
               <input id={`${uid}-consent`} type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 h-4 w-4 accent-current" />
               <span>
                 I agree that VERSIERT may use these details to reply to my enquiry, as described in the{" "}

@@ -4,7 +4,7 @@ import { JsonLd } from "./ui";
 export function Faq({ items, light = false }: { items: { q: string; a: string }[]; light?: boolean }) {
   return (
     <>
-      <div className={`divide-y border-y ${light ? "divide-black/15 border-black/15" : "divide-white/12 border-white/12"}`}>
+      <div className={`divide-y border-y ${light ? "divide-black/15 border-fg/15" : "divide-fg/12 border-fg/12"}`}>
         {items.map((f) => (
           <details key={f.q} className="group py-6">
             <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-medium tracking-[-0.015em] md:text-xl [&::-webkit-details-marker]:hidden">
@@ -13,7 +13,7 @@ export function Faq({ items, light = false }: { items: { q: string; a: string }[
                 +
               </span>
             </summary>
-            <p className={`mt-4 max-w-3xl leading-relaxed ${light ? "text-black/65" : "text-white/65"}`}>{f.a}</p>
+            <p className={`mt-4 max-w-3xl leading-relaxed ${light ? "text-fg/65" : "text-fg/65"}`}>{f.a}</p>
           </details>
         ))}
       </div>

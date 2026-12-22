@@ -21,19 +21,19 @@ export default async function Approach() {
         <div className="container-x">
           <ol className="relative">
             {a.pillars.map((p, i) => (
-              <li key={p.slug} className="grid gap-6 border-t border-white/12 py-12 md:grid-cols-12">
+              <li key={p.slug} className="grid gap-6 border-t border-fg/12 py-12 md:grid-cols-12">
                 <Reveal className="md:col-span-1">
-                  <span className="font-mono text-sm text-white/45">0{i + 1}</span>
+                  <span className="font-mono text-sm text-fg/45">0{i + 1}</span>
                 </Reveal>
                 <Reveal delay={0.05} className="md:col-span-5">
-                  <p className="text-[clamp(2rem,4vw,3.5rem)] font-medium leading-none tracking-[-0.045em]">{svc(p.slug)?.title}</p>
-                  <p className="mt-3 font-mono text-xs uppercase tracking-[0.18em] text-white/55">{p.role}</p>
+                  <p className="font-display text-[clamp(2rem,4vw,3.5rem)] font-medium leading-none tracking-[-0.045em]">{svc(p.slug)?.title}</p>
+                  <p className="mt-3 font-mono text-xs uppercase tracking-[0.18em] text-fg/55">{p.role}</p>
                 </Reveal>
                 <Reveal delay={0.1} className="md:col-span-4">
-                  <p className="text-lg text-white/70">{p.text}</p>
+                  <p className="text-lg text-fg/70">{p.text}</p>
                 </Reveal>
                 <Reveal delay={0.15} className="md:col-span-2 md:text-right">
-                  <Link href={`/services/${p.slug}`} className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
+                  <Link href={`/services/${p.slug}`} className="inline-flex items-center gap-2 text-sm text-fg/70 hover:text-fg">
                     Explore <ArrowUpRight className="h-4 w-4" aria-hidden />
                   </Link>
                 </Reveal>
@@ -42,17 +42,17 @@ export default async function Approach() {
           </ol>
         </div>
       </section>
-      <section className="section light" aria-labelledby="process">
+      <section className="section dark-band" aria-labelledby="process">
         <div className="container-x">
           <h2 id="process" className="heading text-[clamp(2.25rem,5vw,4.5rem)]">
             The process
           </h2>
-          <ol className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-black/10 md:grid-cols-4">
+          <ol className="mt-14 grid gap-px overflow-hidden bg-fg/10 md:grid-cols-4">
             {a.steps.map((s) => (
-              <li key={s.no} className="bg-bone p-8">
-                <span className="font-mono text-sm text-black/45">{s.no}</span>
-                <p className="mt-14 text-2xl font-medium tracking-[-0.03em]">{s.title}</p>
-                <p className="mt-3 text-black/65">{s.text}</p>
+              <li key={s.no} className="bg-bg p-8">
+                <span className="font-mono text-sm text-fg/45">{s.no}</span>
+                <p className="mt-14 text-2xl font-semibold tracking-[-0.03em] font-display">{s.title}</p>
+                <p className="mt-3 text-fg/65">{s.text}</p>
               </li>
             ))}
           </ol>

@@ -19,16 +19,16 @@ export default async function Insights() {
     <>
       <PageHero path="/insights" eyebrow="News & insights" heading={blocks.insights.heading} intro={blocks.insights.intro} />
       {lead && (
-        <section className="section-tight border-b border-white/10" aria-label="Featured article">
+        <section className="section-tight border-b border-fg/10" aria-label="Featured article">
           <div className="container-x">
             <Link href={`/insights/${lead.slug}`} className="group grid gap-8 md:grid-cols-12 md:items-center">
-              <div className="relative aspect-[16/10] overflow-hidden bg-char md:col-span-7">
+              <div className="relative aspect-[16/10] overflow-hidden bg-fg/[0.05] md:col-span-7">
                 <Image src={lead.cover_url || artFor(lead.slug)} alt={lead.cover_alt || ""} fill priority sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-1000 group-hover:scale-[1.03]" />
               </div>
               <div className="md:col-span-4 md:col-start-9">
                 <p className="eyebrow">Featured · {cats.find((c) => c.id === lead.category)?.label}</p>
-                <p className="mt-4 text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-tight tracking-[-0.035em] group-hover:underline group-hover:underline-offset-4">{lead.title}</p>
-                {lead.excerpt && <p className="mt-4 text-white/65">{lead.excerpt}</p>}
+                <p className="font-display mt-4 text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-tight tracking-[-0.035em] group-hover:underline group-hover:underline-offset-4">{lead.title}</p>
+                {lead.excerpt && <p className="mt-4 text-fg/65">{lead.excerpt}</p>}
               </div>
             </Link>
           </div>

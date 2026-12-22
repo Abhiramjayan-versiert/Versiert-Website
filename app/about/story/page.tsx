@@ -20,7 +20,7 @@ export default async function Story() {
       <section className="section">
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <p className="eyebrow lg:col-span-3">Why we exist</p>
-          <div className="space-y-8 text-[clamp(1.25rem,2.2vw,1.75rem)] leading-[1.45] tracking-[-0.015em] text-white/85 lg:col-span-8">
+          <div className="font-display space-y-8 text-[clamp(1.25rem,2.2vw,1.75rem)] leading-[1.45] tracking-[-0.015em] text-fg/85 lg:col-span-8">
             {st.body.map((p, i) => (
               <Reveal key={i} delay={i * 0.05}>
                 <p>{p}</p>
@@ -29,18 +29,18 @@ export default async function Story() {
           </div>
         </div>
       </section>
-      <section className="section light">
+      <section className="section dark-band">
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <p className="eyebrow lg:col-span-3">Milestones</p>
           <div className="lg:col-span-8">
             {timeline.length ? (
-              <ol className="border-l border-black/20">
+              <ol className="border-l border-fg/20">
                 {timeline.map((m, i) => (
                   <li key={i} className="relative pb-12 pl-8 last:pb-0">
-                    <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-black" aria-hidden />
-                    {m.year && <p className="font-mono text-sm tracking-[0.15em] text-black/55">{m.year}</p>}
-                    {m.title && <p className="mt-2 text-2xl font-medium tracking-[-0.02em]">{m.title}</p>}
-                    {m.text && <p className="mt-2 text-black/65">{m.text}</p>}
+                    <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 bg-bg" aria-hidden />
+                    {m.year && <p className="font-mono text-sm tracking-[0.15em] text-fg/55">{m.year}</p>}
+                    {m.title && <p className="mt-2 text-2xl font-semibold tracking-[-0.02em] font-display">{m.title}</p>}
+                    {m.text && <p className="mt-2 text-fg/65">{m.text}</p>}
                   </li>
                 ))}
               </ol>

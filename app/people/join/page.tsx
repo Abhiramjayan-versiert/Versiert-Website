@@ -13,7 +13,7 @@ export default async function Join() {
   return (
     <>
       <PageHero path="/people/join" eyebrow="People" heading={blocks.people.networkHeading} intro={blocks.people.networkText} />
-      <section className="section light">
+      <section className="section dark-band">
         <div className="container-x grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <p className="eyebrow">Who we work with</p>

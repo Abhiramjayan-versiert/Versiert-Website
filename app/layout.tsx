@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { GeistSans } from "geist/font/sans";
-import { GeistMono } from "geist/font/mono";
+import { IBM_Plex_Mono, Inter, Outfit } from "next/font/google";
 import "@/styles/globals.css";
 import { getBlocks } from "@/lib/cms";
 import { SITE_URL } from "@/lib/seo";
@@ -25,7 +24,11 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark", width: "device-width", initialScale: 1 };
+const outfit = Outfit({ subsets: ["latin"], weight: ["500", "600", "800"], variable: "--font-outfit", display: "swap" });
+const inter = Inter({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-inter", display: "swap" });
+const plex = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex", display: "swap" });
+
+export const viewport: Viewport = { themeColor: "#f3f1ec", colorScheme: "light", width: "device-width", initialScale: 1 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const s = (await getBlocks()).settings;
@@ -44,9 +47,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     ...(sameAs.length ? { sameAs } : {}),
   };
   return (
-    <html lang="en-IN" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en-IN" className={`${outfit.variable} ${inter.variable} ${plex.variable}`}>
       <body className="font-sans antialiased">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-black">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-fg focus:px-4 focus:py-2 focus:text-bg">
           Skip to content
         </a>
         <Header brand={s.brand} />

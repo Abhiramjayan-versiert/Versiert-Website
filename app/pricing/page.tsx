@@ -42,7 +42,7 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
         const list = offers.filter((o) => o.service === s.slug);
         const light = i % 2 === 1;
         return (
-          <section key={s.slug} id={s.slug} className={`section scroll-mt-16 ${light ? "light" : ""}`} aria-labelledby={`p-${s.slug}`}>
+          <section key={s.slug} id={s.slug} className={`section scroll-mt-16 ${light ? "dark-band" : ""}`} aria-labelledby={`p-${s.slug}`}>
             <div className="container-x">
               <div className="grid gap-10 lg:grid-cols-12">
                 <div className="lg:col-span-5">
@@ -54,9 +54,9 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
                 </div>
                 <div className="lg:col-span-6 lg:col-start-7">
                   {list.length === 0 ? (
-                    <div className={`rounded-2xl border p-8 ${light ? "border-black/15" : "border-white/15"}`}>
+                    <div className={` border p-8 ${light ? "border-fg/15" : "border-fg/15"}`}>
                       <p className="font-mono text-[0.68rem] uppercase tracking-[0.16em] opacity-60">{modeLabel("quote")}</p>
-                      <p className="mt-3 text-3xl font-medium tracking-[-0.03em]">Request a Custom Quote</p>
+                      <p className="mt-3 text-3xl font-semibold tracking-[-0.03em] font-display">Request a Custom Quote</p>
                       <ul className="mt-6 grid gap-2 sm:grid-cols-2">
                         {s.offerings.map((o) => (
                           <li key={o} className="flex gap-2 opacity-80">
@@ -68,17 +68,17 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
                   ) : (
                     <ul className="space-y-4">
                       {list.map((o) => (
-                        <li key={o.title} className={`rounded-2xl border p-8 ${light ? "border-black/15" : "border-white/15"} ${o.available ? "" : "opacity-60"}`}>
+                        <li key={o.title} className={` border p-8 ${light ? "border-fg/15" : "border-fg/15"} ${o.available ? "" : "opacity-60"}`}>
                           <div className="flex flex-wrap items-start justify-between gap-4">
                             <div>
                               <p className="font-mono text-[0.68rem] uppercase tracking-[0.16em] opacity-60">{modeLabel(o.mode)}</p>
-                              <p className="mt-2 text-2xl font-medium tracking-[-0.03em]">{o.title}</p>
+                              <p className="mt-2 text-2xl font-semibold tracking-[-0.03em] font-display">{o.title}</p>
                             </div>
                             <p className="text-right">
                               {o.starting_price !== null ? (
                                 <>
                                   <span className="block text-xs opacity-60">Starting from</span>
-                                  <span className="text-3xl font-medium tracking-[-0.03em]">{inr(o.starting_price)}</span>
+                                  <span className="text-3xl font-semibold tracking-[-0.03em] font-display">{inr(o.starting_price)}</span>
                                   {o.billing_note && <span className="block text-sm opacity-60">{o.billing_note}</span>}
                                 </>
                               ) : (
@@ -118,20 +118,20 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
       })}
 
       {/* Sales team */}
-      <section id="sales" className="section light scroll-mt-16" aria-labelledby="sales-title">
+      <section id="sales" className="section dark-band scroll-mt-16" aria-labelledby="sales-title">
         <div className="container-x grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <p className="eyebrow">Sales team</p>
             <h2 id="sales-title" className="heading mt-5 text-[clamp(2.25rem,4.5vw,4rem)]">
               Connect with our sales team.
             </h2>
-            <p className="mt-5 text-black/65">Request a quote, discuss a project, book a consultation or simply speak to someone. We&apos;ll come back to you with clear next steps.</p>
-            <ul className="mt-8 space-y-2 text-black/70">
+            <p className="mt-5 text-fg/65">Request a quote, discuss a project, book a consultation or simply speak to someone. We&apos;ll come back to you with clear next steps.</p>
+            <ul className="mt-8 space-y-2 text-fg/70">
               <li>— Discovery call</li>
               <li>— Branding, marketing, automation or AI consultation</li>
               <li>— A tailored quotation</li>
             </ul>
-            <p className="mt-8 text-sm text-black/55">Consultation times are confirmed by our team. We&apos;ll suggest a slot that suits you.</p>
+            <p className="mt-8 text-sm text-fg/55">Consultation times are confirmed by our team. We&apos;ll suggest a slot that suits you.</p>
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
             <EnquiryForm
@@ -160,14 +160,14 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
         </div>
       </section>
 
-      <section className="section border-t border-white/10">
+      <section className="section border-t border-fg/10">
         <div className="container-x">
           <h2 className="display text-[clamp(2.75rem,9vw,8.5rem)]">
             <MaskLines lines={pr.closingHeading} />
           </h2>
           <Reveal>
             <div className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-              <p className="max-w-xl text-lg text-white/70">{pr.closingText}</p>
+              <p className="max-w-xl text-lg text-fg/70">{pr.closingText}</p>
               <TrackLink href="/pricing?kind=sales#sales" event="pricing_cta" props={{ cta: "closing" }} className="btn btn-light">
                 Talk to our sales team <ArrowUpRight className="h-4 w-4" aria-hidden />
               </TrackLink>

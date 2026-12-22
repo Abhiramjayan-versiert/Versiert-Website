@@ -9,9 +9,9 @@ export function BackToTop() {
     <button
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })}
-      className="inline-flex items-center gap-2 hover:text-white"
+      className="inline-flex items-center gap-2 uppercase hover:text-fg"
     >
-      Back to top <ArrowUp className="h-4 w-4" aria-hidden />
+      Top <ArrowUp className="h-3.5 w-3.5" aria-hidden />
     </button>
   );
 }
@@ -31,7 +31,7 @@ export function FloatingTop() {
       type="button"
       aria-label="Back to top"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className="fixed bottom-5 right-5 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-black/70 text-white backdrop-blur transition-colors hover:bg-white hover:text-black"
+      className="fixed bottom-5 right-5 z-40 flex h-11 w-11 items-center justify-center border border-fg/15 bg-bg text-fg transition-colors hover:bg-fg hover:text-bg"
     >
       <ArrowUp className="h-4 w-4" aria-hidden />
     </button>
@@ -47,7 +47,7 @@ export function WhatsAppButton({ number }: { number: string }) {
       href={`https://wa.me/${digits}?text=${encodeURIComponent("Hi VERSIERT, I'd like to know more.")}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-5 left-5 z-40 flex h-12 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-black shadow-lg"
+      className="fixed bottom-5 left-5 z-40 flex h-12 items-center gap-2 bg-fg px-4 text-sm font-medium text-fg shadow-lg"
       onClick={() => track("whatsapp_click")}
     >
       <MessageCircle className="h-4 w-4" aria-hidden /> WhatsApp
@@ -105,9 +105,9 @@ export function CookieConsent() {
         </>
       )}
       {ready && (consent === null || open) && (
-        <div role="dialog" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-xl rounded-2xl border border-white/15 bg-[#0c0c0c]/95 p-5 text-sm shadow-2xl backdrop-blur sm:inset-x-auto sm:right-5 sm:bottom-5">
-          <p className="font-medium text-white">Cookies</p>
-          <p className="mt-2 leading-relaxed text-white/65">
+        <div role="dialog" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-xl dark-band border border-fg/15 p-5 text-sm sm:inset-x-auto sm:right-5 sm:bottom-5">
+          <p className="font-medium text-fg">Cookies</p>
+          <p className="mt-2 leading-relaxed text-fg/65">
             We use strictly necessary storage to run this site. With your permission we also use privacy-friendly analytics to understand which pages are useful.{" "}
             <a href="/privacy" className="underline underline-offset-4">
               Privacy Policy

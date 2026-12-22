@@ -29,13 +29,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             {label(a.category)} · <time dateTime={a.published_at ?? undefined}>{date}</time> · {Math.max(1, Math.round(words / 220))} min read
           </p>
           <h1 className="heading mt-5 text-[clamp(2.5rem,6vw,5.5rem)]">{a.title}</h1>
-          {a.excerpt && <p className="mt-6 text-xl leading-relaxed text-white/70">{a.excerpt}</p>}
-          {a.author_name && <p className="mt-6 text-white/55">By {a.author_name}</p>}
+          {a.excerpt && <p className="mt-6 text-xl leading-relaxed text-fg/70">{a.excerpt}</p>}
+          {a.author_name && <p className="mt-6 text-fg/55">By {a.author_name}</p>}
         </div>
       </header>
       {a.cover_url && (
         <div className="container-x mt-12">
-          <div className="relative aspect-[16/8] overflow-hidden bg-char">
+          <div className="relative aspect-[16/8] overflow-hidden bg-fg/[0.05]">
             <Image src={a.cover_url} alt={a.cover_alt || ""} fill priority sizes="100vw" className="object-cover" />
           </div>
         </div>
@@ -51,12 +51,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             ))}
           </ul>
         )}
-        <div className="mt-12 border-t border-white/12 pt-8">
+        <div className="mt-12 border-t border-fg/12 pt-8">
           <ShareLinks title={a.title} url={abs(`/insights/${a.slug}`)} />
         </div>
       </div>
       {a.related.length > 0 && (
-        <section className="section border-t border-white/10" aria-labelledby="related">
+        <section className="section border-t border-fg/10" aria-labelledby="related">
           <div className="container-x">
             <h2 id="related" className="heading text-[clamp(2rem,4vw,3.5rem)]">
               Keep reading

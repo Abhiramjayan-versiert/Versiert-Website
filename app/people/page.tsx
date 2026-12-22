@@ -31,7 +31,7 @@ export default async function People() {
         </nav>
       </PageHero>
       {featured.length > 0 && (
-        <section className="section-tight border-b border-white/10" aria-label="Featured">
+        <section className="section-tight border-b border-fg/10" aria-label="Featured">
           <div className="container-x grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3">
             {featured.map((p) => (
               <PersonCard key={p.slug} p={p} dept={depts.find((d) => d.id === p.department)?.label ?? ""} />
@@ -56,17 +56,17 @@ export default async function People() {
           )}
         </div>
       </section>
-      <section className="section light" aria-labelledby="depts">
+      <section className="section dark-band" aria-labelledby="depts">
         <div className="container-x">
           <h2 id="depts" className="eyebrow">
             How we're organised
           </h2>
-          <ul className="mt-10 grid gap-px overflow-hidden rounded-2xl bg-black/10 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid gap-px overflow-hidden bg-fg/10 sm:grid-cols-2 lg:grid-cols-3">
             {depts.map((d, i) => (
-              <li key={d.id} className="bg-bone p-8">
-                <span className="font-mono text-xs text-black/45">0{i + 1}</span>
-                <p className="mt-10 text-2xl font-medium tracking-[-0.03em]">{d.label}</p>
-                <p className="mt-2 text-sm text-black/55">
+              <li key={d.id} className="bg-bg p-8">
+                <span className="font-mono text-xs text-fg/45">0{i + 1}</span>
+                <p className="mt-10 text-2xl font-semibold tracking-[-0.03em] font-display">{d.label}</p>
+                <p className="mt-2 text-sm text-fg/55">
                   {people.filter((p) => p.department === d.id).length ? `${people.filter((p) => p.department === d.id).length} on the team page` : "Growing"}
                 </p>
               </li>

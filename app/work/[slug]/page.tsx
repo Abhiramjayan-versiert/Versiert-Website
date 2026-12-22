@@ -20,9 +20,9 @@ function Video({ url, title }: { url: string; title: string }) {
   const v = parseVideoUrl(url);
   if (!v) return null;
   return (
-    <div className="relative aspect-video w-full overflow-hidden bg-char">
+    <div className="relative aspect-video w-full overflow-hidden bg-fg/[0.05]">
       {v.kind === "file" ? (
-        <video src={v.src} controls playsInline preload="metadata" className="absolute inset-0 h-full w-full bg-black" />
+        <video src={v.src} controls playsInline preload="metadata" className="absolute inset-0 h-full w-full bg-bg" />
       ) : (
         <iframe src={v.embed.replace("autoplay=1", "autoplay=0")} title={title} loading="lazy" className="absolute inset-0 h-full w-full" allow="fullscreen; picture-in-picture; encrypted-media" allowFullScreen />
       )}
@@ -31,12 +31,12 @@ function Video({ url, title }: { url: string; title: string }) {
 }
 
 const Block = ({ n, title, children }: { n: string; title: string; children: React.ReactNode }) => (
-  <div className="grid gap-6 border-t border-white/12 py-14 md:grid-cols-12">
+  <div className="grid gap-6 border-t border-fg/12 py-14 md:grid-cols-12">
     <div className="md:col-span-4">
-      <p className="font-mono text-xs tracking-[0.2em] text-white/45">{n}</p>
-      <h2 className="mt-3 text-2xl font-medium tracking-[-0.03em] md:text-3xl">{title}</h2>
+      <p className="font-mono text-xs tracking-[0.2em] text-fg/45">{n}</p>
+      <h2 className="mt-3 text-2xl font-semibold tracking-[-0.03em] font-display md:text-3xl">{title}</h2>
     </div>
-    <div className="text-lg leading-relaxed text-white/75 md:col-span-7 md:col-start-6">{children}</div>
+    <div className="text-lg leading-relaxed text-fg/75 md:col-span-7 md:col-start-6">{children}</div>
   </div>
 );
 
@@ -62,8 +62,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <h1 className="heading mt-5 text-[clamp(2.75rem,8vw,7.5rem)]">
             <MaskLines lines={[p.title]} animateOnMount />
           </h1>
-          {p.summary && <p className="mt-8 max-w-2xl text-xl leading-relaxed text-white/70">{p.summary}</p>}
-          <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-white/12 pt-6 md:grid-cols-4">
+          {p.summary && <p className="mt-8 max-w-2xl text-xl leading-relaxed text-fg/70">{p.summary}</p>}
+          <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-fg/12 pt-6 md:grid-cols-4">
             {facts.map(([k, v]) => (
               <div key={k}>
                 <dt className="eyebrow">{k}</dt>
@@ -77,7 +77,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         {p.video_url ? (
           <Video url={p.video_url} title={p.title} />
         ) : (
-          <div className="relative aspect-[16/9] overflow-hidden bg-char">
+          <div className="relative aspect-[16/9] overflow-hidden bg-fg/[0.05]">
             <Image src={p.cover_url || artFor(p.slug)} alt={p.cover_alt || p.title} fill priority sizes="100vw" className="object-cover" />
           </div>
         )}
@@ -136,11 +136,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           )}
           {p.results && (
             <Block n={num()} title="Final results">
-              <Paras text={p.results} className="text-white" />
+              <Paras text={p.results} className="text-fg" />
             </Block>
           )}
           {p.external_url && (
-            <div className="border-t border-white/12 py-10">
+            <div className="border-t border-fg/12 py-10">
               <a href={p.external_url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
                 View the live project <ArrowUpRight className="h-4 w-4" aria-hidden />
               </a>
@@ -159,11 +159,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               ) : (
                 <figure key={i} className={i % 3 === 0 ? "md:col-span-2" : ""}>
                   <Reveal>
-                    <div className={`relative overflow-hidden bg-char ${i % 3 === 0 ? "aspect-[16/9]" : "aspect-[4/5]"}`}>
+                    <div className={`relative overflow-hidden bg-fg/[0.05] ${i % 3 === 0 ? "aspect-[16/9]" : "aspect-[4/5]"}`}>
                       <Image src={g.url} alt={g.alt || `${p.title}, image ${i + 1}`} fill sizes={i % 3 === 0 ? "100vw" : "50vw"} className="object-cover" />
                     </div>
                   </Reveal>
-                  {g.caption && <figcaption className="mt-3 text-sm text-white/55">{g.caption}</figcaption>}
+                  {g.caption && <figcaption className="mt-3 text-sm text-fg/55">{g.caption}</figcaption>}
                 </figure>
               )
             )}
@@ -174,7 +174,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <ShareLinks title={p.title} url={abs(`/work/${p.slug}`)} />
       </div>
       {p.related.length > 0 && (
-        <section className="section border-t border-white/10" aria-labelledby="related">
+        <section className="section border-t border-fg/10" aria-labelledby="related">
           <div className="container-x">
             <h2 id="related" className="heading text-[clamp(2rem,4vw,3.5rem)]">
               Related projects

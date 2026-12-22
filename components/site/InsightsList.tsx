@@ -31,12 +31,12 @@ export function InsightsList({ articles, categories }: { articles: Article[]; ca
         </ul>
         <label className="relative block lg:w-72">
           <span className="sr-only">Search articles</span>
-          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-white/40" aria-hidden />
+          <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-fg/40" aria-hidden />
           <input className="field pl-7" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search articles" />
         </label>
       </div>
       {list.length === 0 ? (
-        <p className="mt-14 text-white/55">No articles match.</p>
+        <p className="mt-14 text-fg/55">No articles match.</p>
       ) : (
         <div className="mt-12 grid gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
           {list.map((a) => (

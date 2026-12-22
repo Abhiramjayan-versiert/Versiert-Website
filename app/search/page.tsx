@@ -48,12 +48,12 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   return (
     <>
       <PageHero path="/search" eyebrow="Search" heading={["Search."]}>
-        <form action="/search" role="search" className="mt-10 flex max-w-2xl items-center gap-3 border-b border-white/30 pb-3">
-          <SearchIcon className="h-5 w-5 text-white/50" aria-hidden />
+        <form action="/search" role="search" className="mt-10 flex max-w-2xl items-center gap-3 border-b border-fg/30 pb-3">
+          <SearchIcon className="h-5 w-5 text-fg/50" aria-hidden />
           <label htmlFor="q" className="sr-only">
             Search the site
           </label>
-          <input id="q" name="q" defaultValue={q} autoFocus placeholder="Services, work, people, roles…" className="w-full bg-transparent text-2xl outline-none placeholder:text-white/30" />
+          <input id="q" name="q" defaultValue={q} autoFocus placeholder="Services, work, people, roles…" className="w-full bg-transparent text-2xl outline-none placeholder:text-fg/30" />
           <button className="btn btn-light btn-sm">Search</button>
         </form>
       </PageHero>
@@ -64,21 +64,21 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
               {hits.length} {hits.length === 1 ? "result" : "results"} for “{q}”
             </p>
           )}
-          <ul className="mt-6 divide-y divide-white/12 border-y border-white/12">
+          <ul className="mt-6 divide-y divide-fg/12 border-y border-fg/12">
             {hits.map((h) => (
               <li key={h.href + h.title}>
                 <Link href={h.href} className="group flex items-start justify-between gap-6 py-5">
                   <span>
-                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-white/45">{h.kind}</span>
-                    <span className="mt-1 block text-xl font-medium tracking-[-0.02em] group-hover:underline group-hover:underline-offset-4">{h.title}</span>
-                    {h.text && <span className="mt-1 line-clamp-1 block text-sm text-white/55">{h.text}</span>}
+                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-fg/45">{h.kind}</span>
+                    <span className="mt-1 block text-xl font-semibold tracking-[-0.02em] font-display group-hover:underline group-hover:underline-offset-4">{h.title}</span>
+                    {h.text && <span className="mt-1 line-clamp-1 block text-sm text-fg/55">{h.text}</span>}
                   </span>
-                  <ArrowUpRight className="mt-6 h-4 w-4 shrink-0 text-white/40" aria-hidden />
+                  <ArrowUpRight className="mt-6 h-4 w-4 shrink-0 text-fg/40" aria-hidden />
                 </Link>
               </li>
             ))}
           </ul>
-          {q.length >= 2 && hits.length === 0 && <p className="mt-8 text-white/60">Nothing found. Try another word, or <Link href="/contact" className="underline underline-offset-4">ask us directly</Link>.</p>}
+          {q.length >= 2 && hits.length === 0 && <p className="mt-8 text-fg/60">Nothing found. Try another word, or <Link href="/contact" className="underline underline-offset-4">ask us directly</Link>.</p>}
         </div>
       </section>
     </>

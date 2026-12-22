@@ -14,12 +14,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
 const List = ({ title, items }: { title: string; items: string[] }) =>
   items.length ? (
-    <div className="border-t border-white/12 py-10">
-      <h2 className="text-2xl font-medium tracking-[-0.03em]">{title}</h2>
-      <ul className="mt-5 space-y-3 text-white/75">
+    <div className="border-t border-fg/12 py-10">
+      <h2 className="text-2xl font-semibold tracking-[-0.03em] font-display">{title}</h2>
+      <ul className="mt-5 space-y-3 text-fg/75">
         {items.map((x) => (
           <li key={x} className="flex gap-3">
-            <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-white/60" aria-hidden />
+            <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-fg/60" aria-hidden />
             {x}
           </li>
         ))}
@@ -49,7 +49,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
           <Breadcrumbs path={`/careers/${j.id}`} last={j.title} />
           <p className="eyebrow mt-10">Careers · {j.department || "Open role"}</p>
           <h1 className="heading mt-5 text-[clamp(2.75rem,7vw,6.5rem)]">{j.title}</h1>
-          <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-white/12 pt-6 md:grid-cols-4">
+          <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-fg/12 pt-6 md:grid-cols-4">
             {facts.map(([k, v]) => (
               <div key={k}>
                 <dt className="eyebrow">{k}</dt>
@@ -69,30 +69,30 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
         <div className="container-x grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
             {j.about && (
-              <div className="border-t border-white/12 py-10">
-                <h2 className="text-2xl font-medium tracking-[-0.03em]">About the role</h2>
-                <Paras text={j.about} className="mt-5 text-lg leading-relaxed text-white/75" />
+              <div className="border-t border-fg/12 py-10">
+                <h2 className="text-2xl font-semibold tracking-[-0.03em] font-display">About the role</h2>
+                <Paras text={j.about} className="mt-5 text-lg leading-relaxed text-fg/75" />
               </div>
             )}
             <List title="Responsibilities" items={j.responsibilities} />
             <List title="Required skills" items={j.skills} />
             {j.needs && j.skills.length === 0 && (
-              <div className="border-t border-white/12 py-10">
-                <h2 className="text-2xl font-medium tracking-[-0.03em]">What you&apos;ll need</h2>
-                <Paras text={j.needs} className="mt-5 text-lg leading-relaxed text-white/75" />
+              <div className="border-t border-fg/12 py-10">
+                <h2 className="text-2xl font-semibold tracking-[-0.03em] font-display">What you&apos;ll need</h2>
+                <Paras text={j.needs} className="mt-5 text-lg leading-relaxed text-fg/75" />
               </div>
             )}
             <List title="Preferred qualifications" items={j.preferred} />
           </div>
         </div>
       </section>
-      <section id="apply" className="section light scroll-mt-20" aria-labelledby="apply-title">
+      <section id="apply" className="section dark-band scroll-mt-20" aria-labelledby="apply-title">
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <h2 id="apply-title" className="heading text-[clamp(2rem,4vw,3.5rem)]">
               Apply for {j.title}
             </h2>
-            <p className="mt-4 text-black/65">Your application goes straight to our hiring team. We review every one.</p>
+            <p className="mt-4 text-fg/65">Your application goes straight to our hiring team. We review every one.</p>
             <Link href="/careers" className="mt-6 inline-block text-sm underline underline-offset-4">
               All openings
             </Link>

@@ -22,14 +22,14 @@ export default async function CaseStudies() {
           ) : (
             list.map((p, i) => (
               <Link key={p.slug} href={`/work/${p.slug}`} className="group grid gap-8 md:grid-cols-12 md:items-center">
-                <div className={`relative aspect-[16/10] overflow-hidden bg-char md:col-span-7 ${i % 2 ? "md:order-2 md:col-start-6" : ""}`}>
+                <div className={`relative aspect-[16/10] overflow-hidden bg-fg/[0.05] md:col-span-7 ${i % 2 ? "md:order-2 md:col-start-6" : ""}`}>
                   <Image src={p.cover_url || artFor(p.slug)} alt={p.cover_alt || p.title} fill sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-[1.4s] group-hover:scale-[1.04]" />
                 </div>
                 <div className={`md:col-span-4 ${i % 2 ? "md:order-1 md:col-start-1" : "md:col-start-9"}`}>
-                  <p className="font-mono text-xs tracking-[0.2em] text-white/45">Case study {String(i + 1).padStart(2, "0")}</p>
-                  <p className="mt-4 text-[clamp(1.8rem,3.2vw,2.8rem)] font-medium leading-tight tracking-[-0.035em]">{p.title}</p>
-                  {p.client_name && <p className="mt-2 text-white/60">{p.client_name}</p>}
-                  {p.summary && <p className="mt-4 text-white/70">{p.summary}</p>}
+                  <p className="font-mono text-xs tracking-[0.2em] text-fg/45">Case study {String(i + 1).padStart(2, "0")}</p>
+                  <p className="font-display mt-4 text-[clamp(1.8rem,3.2vw,2.8rem)] font-medium leading-tight tracking-[-0.035em]">{p.title}</p>
+                  {p.client_name && <p className="mt-2 text-fg/60">{p.client_name}</p>}
+                  {p.summary && <p className="mt-4 text-fg/70">{p.summary}</p>}
                   <span className="mt-6 inline-flex items-center gap-2 text-sm">
                     Read the case study <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:rotate-45" aria-hidden />
                   </span>

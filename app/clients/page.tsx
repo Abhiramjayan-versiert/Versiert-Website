@@ -27,19 +27,19 @@ export default async function Clients() {
       ) : (
         <>
           {featured.length > 0 && (
-            <section className="section-tight border-b border-white/10" aria-labelledby="featured">
+            <section className="section-tight border-b border-fg/10" aria-labelledby="featured">
               <div className="container-x">
                 <h2 id="featured" className="eyebrow">
                   Featured clients
                 </h2>
                 <div className="mt-10 grid gap-6 md:grid-cols-2">
                   {featured.map((c) => (
-                    <article key={c.slug} className="rounded-2xl border border-white/12 p-8">
+                    <article key={c.slug} className=" border border-fg/12 p-8">
                       <div className="flex h-16 items-center">
                         {c.logo_url ? <Image src={c.logo_url} alt={c.name} width={180} height={64} className="max-h-14 w-auto object-contain invert grayscale" /> : <p className="text-2xl font-medium">{c.name}</p>}
                       </div>
-                      <p className="mt-6 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-white/50">{[c.industry, blocks.clients.categories.find((x) => x.id === c.category)?.label].filter(Boolean).join(" · ")}</p>
-                      {c.description && <p className="mt-4 text-white/70">{c.description}</p>}
+                      <p className="mt-6 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-fg/50">{[c.industry, blocks.clients.categories.find((x) => x.id === c.category)?.label].filter(Boolean).join(" · ")}</p>
+                      {c.description && <p className="mt-4 text-fg/70">{c.description}</p>}
                       {c.projects.length > 0 && (
                         <ul className="mt-6 flex flex-wrap gap-2">
                           {c.projects.map((p) => (
@@ -63,17 +63,17 @@ export default async function Clients() {
             </div>
           </section>
           {quotes.length > 0 && (
-            <section className="section light" aria-labelledby="words">
+            <section className="section dark-band" aria-labelledby="words">
               <div className="container-x">
                 <h2 id="words" className="eyebrow">
                   In their words
                 </h2>
                 <div className="mt-10 grid gap-10 md:grid-cols-2">
                   {quotes.map((c) => (
-                    <figure key={c.slug} className="border-t border-black/15 pt-8">
-                      <blockquote className="text-[clamp(1.3rem,2.3vw,1.9rem)] font-medium leading-snug tracking-[-0.02em]">“{c.testimonial_quote}”</blockquote>
-                      <figcaption className="mt-6 text-black/60">
-                        <span className="text-black">{c.testimonial_name}</span>
+                    <figure key={c.slug} className="border-t border-fg/15 pt-8">
+                      <blockquote className="font-display text-[clamp(1.3rem,2.3vw,1.9rem)] font-medium leading-snug tracking-[-0.02em]">“{c.testimonial_quote}”</blockquote>
+                      <figcaption className="mt-6 text-fg/60">
+                        <span className="text-fg">{c.testimonial_name}</span>
                         {c.testimonial_role ? `, ${c.testimonial_role}` : ""}
                       </figcaption>
                     </figure>

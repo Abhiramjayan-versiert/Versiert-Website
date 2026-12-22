@@ -14,10 +14,10 @@ export default async function Apply({ searchParams }: { searchParams: Promise<{ 
   return (
     <>
       <PageHero path="/careers/apply" eyebrow="Careers" heading={t === "internship" ? ["Apply for an", "internship."] : ["Send a general", "application."]} intro={t === "internship" ? blocks.careers.internships : blocks.careers.general} />
-      <section className="section light">
+      <section className="section dark-band">
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="text-black/65">
+            <p className="text-fg/65">
               Looking for a specific role?{" "}
               <Link href="/careers#openings" className="underline underline-offset-4">
                 See current openings

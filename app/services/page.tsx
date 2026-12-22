@@ -16,7 +16,7 @@ export default async function Services() {
     <>
       <PageHero path="/services" eyebrow="Services" heading={["Everything a brand", "needs to grow."]} intro={blocks.approach.intro} />
       {blocks.services.map((s, i) => (
-        <section key={s.slug} className={`section ${i % 2 ? "light" : ""}`} aria-labelledby={`svc-${s.slug}`}>
+        <section key={s.slug} className={`section ${i % 2 ? "dark-band" : ""}`} aria-labelledby={`svc-${s.slug}`}>
           <div className="container-x grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <p className="font-mono text-sm opacity-50">0{i + 1}</p>
@@ -29,9 +29,9 @@ export default async function Services() {
               <Reveal>
                 <p className="text-lg leading-relaxed opacity-75">{s.description}</p>
               </Reveal>
-              <ul className={`mt-10 grid gap-px overflow-hidden rounded-xl sm:grid-cols-2 ${i % 2 ? "bg-black/10" : "bg-white/10"}`}>
+              <ul className={`mt-10 grid gap-px overflow-hidden sm:grid-cols-2 ${i % 2 ? "bg-fg/10" : "bg-fg/10"}`}>
                 {s.offerings.map((o) => (
-                  <li key={o} className={`px-5 py-4 ${i % 2 ? "bg-bone" : "bg-black"}`}>
+                  <li key={o} className={`px-5 py-4 ${i % 2 ? "bg-bg" : "bg-bg"}`}>
                     {o}
                   </li>
                 ))}
