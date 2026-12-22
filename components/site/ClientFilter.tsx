@@ -1,5 +1,6 @@
 "use client";
 
+import { offsite } from "@/lib/img";
 import { useState } from "react";
 import Image from "next/image";
 import type { Client } from "@/lib/cms";
@@ -44,7 +45,7 @@ export function ClientFilter({ clients, categories }: { clients: Client[]; categ
           const inner = (
             <>
               {c.logo_url ? (
-                <Image src={c.logo_url} alt={c.name} width={180} height={80} className="max-h-14 w-auto object-contain opacity-80 invert grayscale transition-opacity group-hover:opacity-100" />
+                <Image src={c.logo_url} unoptimized={offsite(c.logo_url)} alt={c.name} width={180} height={80} className="max-h-14 w-auto object-contain opacity-80 invert grayscale transition-opacity group-hover:opacity-100" />
               ) : (
                 <span className="text-center text-lg font-medium">{c.name}</span>
               )}

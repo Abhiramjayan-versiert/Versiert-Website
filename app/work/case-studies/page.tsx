@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
@@ -23,7 +24,7 @@ export default async function CaseStudies() {
             list.map((p, i) => (
               <Link key={p.slug} href={`/work/${p.slug}`} className="group grid gap-8 md:grid-cols-12 md:items-center">
                 <div className={`relative aspect-[16/10] overflow-hidden bg-fg/[0.05] md:col-span-7 ${i % 2 ? "md:order-2 md:col-start-6" : ""}`}>
-                  <Image src={p.cover_url || artFor(p.slug)} alt={p.cover_alt || p.title} fill sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-[1.4s] group-hover:scale-[1.04]" />
+                  <Image src={p.cover_url || artFor(p.slug)} unoptimized={offsite(p.cover_url || artFor(p.slug))} alt={p.cover_alt || p.title} fill sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-[1.4s] group-hover:scale-[1.04]" />
                 </div>
                 <div className={`md:col-span-4 ${i % 2 ? "md:order-1 md:col-start-1" : "md:col-start-9"}`}>
                   <p className="font-mono text-xs tracking-[0.2em] text-fg/45">Case study {String(i + 1).padStart(2, "0")}</p>

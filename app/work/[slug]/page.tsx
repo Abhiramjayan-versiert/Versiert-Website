@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -78,7 +79,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <Video url={p.video_url} title={p.title} />
         ) : (
           <div className="relative aspect-[16/9] overflow-hidden bg-fg/[0.05]">
-            <Image src={p.cover_url || artFor(p.slug)} alt={p.cover_alt || p.title} fill priority sizes="100vw" className="object-cover" />
+            <Image src={p.cover_url || artFor(p.slug)} unoptimized={offsite(p.cover_url || artFor(p.slug))} alt={p.cover_alt || p.title} fill priority sizes="100vw" className="object-cover" />
           </div>
         )}
       </div>
@@ -160,7 +161,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <figure key={i} className={i % 3 === 0 ? "md:col-span-2" : ""}>
                   <Reveal>
                     <div className={`relative overflow-hidden bg-fg/[0.05] ${i % 3 === 0 ? "aspect-[16/9]" : "aspect-[4/5]"}`}>
-                      <Image src={g.url} alt={g.alt || `${p.title}, image ${i + 1}`} fill sizes={i % 3 === 0 ? "100vw" : "50vw"} className="object-cover" />
+                      <Image src={g.url} unoptimized={offsite(g.url)} alt={g.alt || `${p.title}, image ${i + 1}`} fill sizes={i % 3 === 0 ? "100vw" : "50vw"} className="object-cover" />
                     </div>
                   </Reveal>
                   {g.caption && <figcaption className="mt-3 text-sm text-fg/55">{g.caption}</figcaption>}

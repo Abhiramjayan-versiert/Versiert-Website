@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import type { Blocks, Person } from "@/lib/cms";
@@ -30,7 +31,7 @@ export function Leadership({ leaders, heading, people = [], legalName }: { leade
               <>
                 <div className="relative aspect-[4/5] overflow-hidden bg-fg/[0.05]">
                   {photo ? (
-                    <Image src={photo} alt={l.name} fill sizes="(min-width: 768px) 23vw, 50vw" className="object-cover grayscale transition-all duration-700 group-hover:grayscale-0" />
+                    <Image src={photo} unoptimized={offsite(photo)} alt={l.name} fill sizes="(min-width: 768px) 23vw, 50vw" className="object-cover grayscale transition-all duration-700 group-hover:grayscale-0" />
                   ) : (
                     <span className="font-display absolute inset-0 flex items-center justify-center text-6xl font-semibold tracking-[-0.05em] text-fg/15">{initials(l.name)}</span>
                   )}

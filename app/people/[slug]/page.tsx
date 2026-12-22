@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,7 +26,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
           <div className="mt-12 grid gap-12 lg:grid-cols-12">
             <div className="relative aspect-[4/5] overflow-hidden bg-fg/[0.05] lg:col-span-5">
               {p.photo_url ? (
-                <Image src={p.photo_url} alt={p.name} fill priority sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
+                <Image src={p.photo_url} unoptimized={offsite(p.photo_url)} alt={p.name} fill priority sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
               ) : (
                 <span className="absolute inset-0 flex items-center justify-center text-8xl font-medium text-fg/15" aria-hidden>
                   {p.name

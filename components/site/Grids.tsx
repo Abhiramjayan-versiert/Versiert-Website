@@ -1,5 +1,6 @@
 "use client";
 
+import { offsite } from "@/lib/img";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -139,7 +140,7 @@ export function Directory({ people, departments }: { people: Person[]; departmen
           <li key={p.slug}>
             <Link href={`/people/${p.slug}`} className="grid grid-cols-[3rem_1fr] items-center gap-4 py-4 hover:bg-black/[0.03] sm:grid-cols-[3rem_2fr_2fr_2fr]">
               <span className="relative h-12 w-12 overflow-hidden bg-bg-2">
-                {p.photo_url && <Image src={p.photo_url} alt="" fill sizes="48px" className="object-cover" />}
+                {p.photo_url && <Image src={p.photo_url} unoptimized={offsite(p.photo_url)} alt="" fill sizes="48px" className="object-cover" />}
               </span>
               <span className="font-medium">{p.name}</span>
               <span className="col-start-2 text-sm text-fg/60 sm:col-start-auto">{p.designation}</span>

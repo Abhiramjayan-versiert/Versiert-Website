@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getArticle, getSite } from "@/lib/cms";
@@ -36,7 +37,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {a.cover_url && (
         <div className="container-x mt-12">
           <div className="relative aspect-[16/8] overflow-hidden bg-fg/[0.05]">
-            <Image src={a.cover_url} alt={a.cover_alt || ""} fill priority sizes="100vw" className="object-cover" />
+            <Image src={a.cover_url} unoptimized={offsite(a.cover_url)} alt={a.cover_alt || ""} fill priority sizes="100vw" className="object-cover" />
           </div>
         </div>
       )}

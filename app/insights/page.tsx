@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import { getArticles, getSite } from "@/lib/cms";
@@ -23,7 +24,7 @@ export default async function Insights() {
           <div className="container-x">
             <Link href={`/insights/${lead.slug}`} className="group grid gap-8 md:grid-cols-12 md:items-center">
               <div className="relative aspect-[16/10] overflow-hidden bg-fg/[0.05] md:col-span-7">
-                <Image src={lead.cover_url || artFor(lead.slug)} alt={lead.cover_alt || ""} fill priority sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-1000 group-hover:scale-[1.03]" />
+                <Image src={lead.cover_url || artFor(lead.slug)} unoptimized={offsite(lead.cover_url || artFor(lead.slug))} alt={lead.cover_alt || ""} fill priority sizes="(min-width: 768px) 55vw, 100vw" className="object-cover transition-transform duration-1000 group-hover:scale-[1.03]" />
               </div>
               <div className="md:col-span-4 md:col-start-9">
                 <p className="eyebrow">Featured · {cats.find((c) => c.id === lead.category)?.label}</p>

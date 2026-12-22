@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -15,6 +16,7 @@ export function ProjectCard({ p, labels, tall = false, priority = false }: { p: 
       <div className={`relative w-full overflow-hidden bg-fg/[0.05] ${tall ? "aspect-[4/5]" : "aspect-[16/11]"}`}>
         <Image
           src={p.cover_url || artFor(p.slug)}
+          unoptimized={offsite(p.cover_url || artFor(p.slug))}
           alt={p.cover_alt || p.title}
           fill
           priority={priority}
@@ -41,7 +43,7 @@ export function PersonCard({ p, dept }: { p: Person; dept: string }) {
     <Link href={`/people/${p.slug}`} className="group block">
       <div className="relative aspect-[4/5] overflow-hidden bg-fg/[0.05]">
         {p.photo_url ? (
-          <Image src={p.photo_url} alt={p.name} fill sizes="(min-width: 1024px) 23vw, (min-width: 640px) 33vw, 50vw" className="object-cover grayscale transition-all duration-700 group-hover:scale-[1.03] group-hover:grayscale-0" />
+          <Image src={p.photo_url} unoptimized={offsite(p.photo_url)} alt={p.name} fill sizes="(min-width: 1024px) 23vw, (min-width: 640px) 33vw, 50vw" className="object-cover grayscale transition-all duration-700 group-hover:scale-[1.03] group-hover:grayscale-0" />
         ) : (
           <span className="font-display absolute inset-0 flex items-center justify-center text-6xl font-semibold tracking-[-0.05em] text-fg/15">
             {p.name
@@ -64,7 +66,7 @@ export function ArticleCard({ a, label, light = false }: { a: Article; label: st
   return (
     <Link href={`/insights/${a.slug}`} className="group block">
       <div className="relative aspect-[16/10] overflow-hidden bg-fg/[0.05]">
-        <Image src={a.cover_url || artFor(a.slug)} alt={a.cover_alt || ""} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover transition-transform duration-1000 group-hover:scale-[1.04]" />
+        <Image src={a.cover_url || artFor(a.slug)} unoptimized={offsite(a.cover_url || artFor(a.slug))} alt={a.cover_alt || ""} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover transition-transform duration-1000 group-hover:scale-[1.04]" />
       </div>
       <p className={`mt-4 font-mono text-[0.65rem] uppercase tracking-[0.16em] ${light ? "text-fg/50" : "text-fg/50"}`}>
         {label} · <time dateTime={a.published_at ?? undefined}>{date}</time>

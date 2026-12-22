@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
@@ -166,7 +167,7 @@ export default async function Home() {
               {clients.slice(0, 12).map((c) => (
                 <li key={c.slug} className="flex aspect-[3/2] items-center justify-center border-b border-r border-fg/12 p-6">
                   {c.logo_url ? (
-                    <Image src={c.logo_url} alt={c.name} width={160} height={80} className="max-h-12 w-auto object-contain opacity-80 grayscale" />
+                    <Image src={c.logo_url} unoptimized={offsite(c.logo_url)} alt={c.name} width={160} height={80} className="max-h-12 w-auto object-contain opacity-80 grayscale" />
                   ) : (
                     <span className="text-center text-sm text-fg/60">{c.name}</span>
                   )}

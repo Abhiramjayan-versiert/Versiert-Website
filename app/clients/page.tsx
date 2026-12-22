@@ -1,3 +1,4 @@
+import { offsite } from "@/lib/img";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -36,7 +37,7 @@ export default async function Clients() {
                   {featured.map((c) => (
                     <article key={c.slug} className=" border border-fg/12 p-8">
                       <div className="flex h-16 items-center">
-                        {c.logo_url ? <Image src={c.logo_url} alt={c.name} width={180} height={64} className="max-h-14 w-auto object-contain invert grayscale" /> : <p className="text-2xl font-medium">{c.name}</p>}
+                        {c.logo_url ? <Image src={c.logo_url} unoptimized={offsite(c.logo_url)} alt={c.name} width={180} height={64} className="max-h-14 w-auto object-contain invert grayscale" /> : <p className="text-2xl font-medium">{c.name}</p>}
                       </div>
                       <p className="mt-6 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-fg/50">{[c.industry, blocks.clients.categories.find((x) => x.id === c.category)?.label].filter(Boolean).join(" · ")}</p>
                       {c.description && <p className="mt-4 text-fg/70">{c.description}</p>}
