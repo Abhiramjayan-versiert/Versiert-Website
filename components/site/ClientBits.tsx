@@ -44,7 +44,7 @@ export function WhatsAppButton({ number }: { number: string }) {
   if (digits.length < 10) return null;
   return (
     <a
-      href={`https://wa.me/${digits}?text=${encodeURIComponent("Hi VERSIERT, I'd like to know more.")}`}
+      href={`https://wa.me/${digits}?text=${encodeURIComponent("Hi Versiert, I'd like to know more.")}`}
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-5 left-5 z-40 flex h-12 items-center gap-2 bg-fg px-4 text-sm font-medium text-fg shadow-lg"

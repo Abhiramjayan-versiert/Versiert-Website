@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
-export const alt = "Versiert Solutions: Branding, Marketing, Automations & Custom AI";
+export const alt = "Versiert: Branding, Marketing, Automations & Custom AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -15,7 +15,7 @@ export default async function OpengraphImage() {
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#0e0e0e", padding: "56px 64px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", ...meta }}>
-          <span>VERSIERT SOLUTIONS LLP</span>
+          <span>VERSIERT</span>
           <span>VERSIERT.IN</span>
         </div>
         <div style={{ display: "flex", justifyContent: "center" }}>

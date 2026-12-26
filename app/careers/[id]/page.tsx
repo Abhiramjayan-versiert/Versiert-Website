@@ -9,7 +9,7 @@ import { ShareLinks } from "@/components/site/ClientBits";
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const j = await getJob((await params).id);
   if (!j) return { title: "Role not available", robots: { index: false } };
-  return pageMeta(`/careers/${j.id}`, `${j.title}${j.department ? ` (${j.department})` : ""}`, (j.about || `Join VERSIERT as ${j.title}.`).slice(0, 160));
+  return pageMeta(`/careers/${j.id}`, `${j.title}${j.department ? ` (${j.department})` : ""}`, (j.about || `Join Versiert as ${j.title}.`).slice(0, 160));
 }
 
 const List = ({ title, items }: { title: string; items: string[] }) =>
@@ -61,7 +61,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
             <a href="#apply" className="btn btn-light">
               Apply for this role
             </a>
-            <ShareLinks title={`${j.title} at VERSIERT`} url={abs(`/careers/${j.id}`)} />
+            <ShareLinks title={`${j.title} at Versiert`} url={abs(`/careers/${j.id}`)} />
           </div>
         </div>
       </section>

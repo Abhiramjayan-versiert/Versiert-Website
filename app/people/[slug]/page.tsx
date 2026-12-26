@@ -10,7 +10,7 @@ import { Breadcrumbs, JsonLd, Paras } from "@/components/site/ui";
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const p = await getPerson((await params).slug);
   if (!p) return { title: "Profile not found", robots: { index: false } };
-  return pageMeta(`/people/${p.slug}`, `${p.name}${p.designation ? `, ${p.designation}` : ""}`, p.intro || `${p.name} at VERSIERT.`, { image: p.photo_url });
+  return pageMeta(`/people/${p.slug}`, `${p.name}${p.designation ? `, ${p.designation}` : ""}`, p.intro || `${p.name} at Versiert.`, { image: p.photo_url });
 }
 
 export default async function PersonPage({ params }: { params: Promise<{ slug: string }> }) {

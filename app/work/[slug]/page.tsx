@@ -14,7 +14,7 @@ import { MaskLines, Reveal } from "@/components/Reveal";
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const p = await getProject((await params).slug);
   if (!p) return { title: "Project not found", robots: { index: false } };
-  return pageMeta(`/work/${p.slug}`, p.seo_title || p.title, p.seo_description || p.summary || `${p.title}, a project by VERSIERT.`, { image: p.cover_url, type: "article" });
+  return pageMeta(`/work/${p.slug}`, p.seo_title || p.title, p.seo_description || p.summary || `${p.title}, a project by Versiert.`, { image: p.cover_url, type: "article" });
 }
 
 function Video({ url, title }: { url: string; title: string }) {

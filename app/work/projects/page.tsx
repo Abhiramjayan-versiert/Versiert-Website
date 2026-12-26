@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 import { EmptyState, PageHero } from "@/components/site/ui";
 
 export async function generateMetadata() {
-  return pageMeta("/work/projects", "Projects", "An index of every published VERSIERT project: client, category, services and year.");
+  return pageMeta("/work/projects", "Projects", "An index of every published Versiert project: client, category, services and year.");
 }
 
 export default async function Projects() {

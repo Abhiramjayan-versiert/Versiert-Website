@@ -6,7 +6,7 @@ import { MAIN_NAV, FOOTER_NAV } from "@/lib/nav";
 import { PageHero } from "@/components/site/ui";
 
 export async function generateMetadata() {
-  return pageMeta("/search", "Search", "Search the VERSIERT website: services, work, people, careers and articles.", { noindex: true });
+  return pageMeta("/search", "Search", "Search the Versiert website: services, work, people, careers and articles.", { noindex: true });
 }
 
 type Hit = { href: string; title: string; kind: string; text?: string };

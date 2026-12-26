@@ -241,7 +241,7 @@ export function ApplicationForm({ endpoint, fallbackEmail, openingId, positionTi
         <label className="flex items-start gap-3 text-sm text-fg/70">
           <input id={`${uid}-consent`} type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 h-4 w-4" />
           <span>
-            I consent to VERSIERT storing my details and resume to assess this application and contact me about it. Applications are kept for up to 12 months; see the{" "}
+            I consent to Versiert storing my details and resume to assess this application and contact me about it. Applications are kept for up to 12 months; see the{" "}
             <Link href="/privacy" className="underline underline-offset-4">
               Privacy Policy
             </Link>

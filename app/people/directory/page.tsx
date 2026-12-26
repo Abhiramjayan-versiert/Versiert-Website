@@ -4,7 +4,7 @@ import { EmptyState, PageHero } from "@/components/site/ui";
 import { Directory } from "@/components/site/Grids";
 
 export async function generateMetadata() {
-  return pageMeta("/people/directory", "Employee Directory", "Find VERSIERT team members by name, designation or department.");
+  return pageMeta("/people/directory", "Employee Directory", "Find Versiert team members by name, designation or department.");
 }
 
 export default async function DirectoryPage() {

@@ -31,7 +31,7 @@ export default async function People() {
           </Link>
         </nav>
       </PageHero>
-      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.legalName} />
+      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.brand} />
       {featured.length > 0 && (
         <section className="section-tight border-b border-fg/10" aria-label="Featured">
           <div className="container-x grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3">

@@ -53,7 +53,7 @@ export default async function Careers() {
             <Image src="/images/about/about-2.webp" alt="" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
-            <p className="eyebrow">Life at VERSIERT</p>
+            <p className="eyebrow">Life at Versiert</p>
             <h2 id="life" className="heading mt-5 text-[clamp(2rem,4vw,3.5rem)]">
               {c.life}
             </h2>

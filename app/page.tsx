@@ -41,7 +41,7 @@ export default async function Home() {
         primary={h.primaryCta}
         secondary={h.secondaryCta}
         services={blocks.services}
-        legalName={s.legalName}
+        legalName={s.brand}
         place={[s.city, "India"].filter(Boolean).join(", ")}
       />
 

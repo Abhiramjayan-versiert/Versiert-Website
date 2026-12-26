@@ -56,7 +56,7 @@ export default async function About() {
           </ul>
         </div>
       </section>
-      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.legalName} />
+      <Leadership leaders={blocks.people.leadership} heading={blocks.people.leadershipHeading} people={people} legalName={blocks.settings.brand} />
       <CtaBand heading={["Let's build", "something lasting."]} href="/contact" label="Talk to us" secondary={{ href: "/people", label: "Meet the team" }} />
     </>
   );

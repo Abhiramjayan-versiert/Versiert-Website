@@ -40,7 +40,7 @@ export const MAIN_NAV: NavGroup[] = [
     href: "/people",
     label: "People",
     children: [
-      { href: "/people", label: "Our Team", text: "The people behind VERSIERT" },
+      { href: "/people", label: "Our Team", text: "The people behind Versiert" },
       { href: "/people/directory", label: "Employee Directory", text: "Find someone by name or department" },
       { href: "/people/join", label: "Join Our Network", text: "Freelancers and collaborators" },
     ],

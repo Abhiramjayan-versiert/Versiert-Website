@@ -405,7 +405,7 @@ export function EnquiryForm({ endpoint, fallbackEmail, services, budgets, timeli
             <label className={`flex items-start gap-3 text-sm ${light ? "text-fg/70" : "text-fg/70"}`}>
               <input id={`${uid}-consent`} type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 h-4 w-4 accent-current" />
               <span>
-                I agree that VERSIERT may use these details to reply to my enquiry, as described in the{" "}
+                I agree that Versiert may use these details to reply to my enquiry, as described in the{" "}
                 <Link href="/privacy" className="underline underline-offset-4">
                   Privacy Policy
                 </Link>

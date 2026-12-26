@@ -2,7 +2,7 @@ import { pageMeta } from "@/lib/seo";
 import { LegalPage } from "@/components/site/LegalPage";
 
 export async function generateMetadata() {
-  return pageMeta("/terms", "Terms & Conditions", "The terms for using the VERSIERT website.");
+  return pageMeta("/terms", "Terms & Conditions", "The terms for using the Versiert website.");
 }
 
 export default function Page() {

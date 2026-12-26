@@ -35,7 +35,7 @@ export default async function Partners() {
           ) : (
             <EmptyState
               title="Partner announcements coming soon."
-              text="Interested in partnering with VERSIERT? We'd like to hear from you."
+              text="Interested in partnering with Versiert? We'd like to hear from you."
               action={
                 <Link href="/contact?type=partnership" className="btn btn-light">
                   Propose a partnership

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getBlocks } from "./cms";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://versiert.in").replace(/\/$/, "");
-export const BRAND = "VERSIERT";
+export const BRAND = "Versiert";
 
 /**
  * Metadata for one page: its own title and description, canonical URL, Open Graph and X cards.
