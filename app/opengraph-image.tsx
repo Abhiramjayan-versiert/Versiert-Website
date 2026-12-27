@@ -8,7 +8,7 @@ export const contentType = "image/png";
 
 /** Share card: the primary logo in Paper White on Film Black, with corner metadata as in the brand book. */
 export default async function OpengraphImage() {
-  const svg = (await readFile(path.join(process.cwd(), "public/brand/logo-primary.svg"), "utf8")).replace('fill="currentColor"', 'fill="#f3f1ec"');
+  const svg = (await readFile(path.join(process.cwd(), "public/brand/logo-wordmark.svg"), "utf8")).replace('fill="currentColor"', 'fill="#f3f1ec"');
   const logo = `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
   const meta = { fontSize: 18, letterSpacing: 4, color: "#a6a8aa", fontFamily: "monospace" } as const;
   return new ImageResponse(
@@ -20,7 +20,7 @@ export default async function OpengraphImage() {
         </div>
         <div style={{ display: "flex", justifyContent: "center" }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={logo} width={640} height={188} alt="" />
+          <img src={logo} width={640} height={136} alt="" />
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", ...meta }}>
           <span>BRANDING · MARKETING · AUTOMATIONS · CUSTOM AI</span>

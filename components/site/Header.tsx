@@ -104,7 +104,7 @@ export function Header({ brand }: { brand: string }) {
     >
       <div className="container-x relative z-10 flex h-[4.5rem] items-center justify-between gap-6">
         <Link href="/" className="block shrink-0" aria-label={`${brand}, home`}>
-          <Logo variant="oneline" className="block h-[19px] w-auto" title="Versiert Solutions" />
+          <Logo variant="wordmark" className="block h-[21px] w-auto" title="Versiert" />
         </Link>
 
         <nav aria-label="Primary" className="hidden lg:block">

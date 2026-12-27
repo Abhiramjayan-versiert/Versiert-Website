@@ -13,7 +13,7 @@ export function Footer({ s }: { s: Settings }) {
       <div className="container-x">
         <div className="grid gap-16 border-t border-fg/12 pt-16 md:pt-24 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <Logo variant="primary" className="block h-auto w-[min(100%,20rem)]" />
+            <Logo variant="wordmark" className="block h-auto w-[min(100%,20rem)]" />
             <p className="mt-10 max-w-sm leading-relaxed text-fg/60">{s.tagline}</p>
             <a href={`mailto:${s.email}`} className="link-line mt-8 inline-block font-display text-2xl font-semibold tracking-[-0.03em]">
               {s.email}
